@@ -93,9 +93,92 @@ Finally, click on "Add sort" and choose "Item" from the dropdown menu. Again, le
 
 Make sure the order of the sorts is checkbox, then "Type", then "Item".
 
-## [Optional] Setting up where to buy
+## [Optional] The "Where to buy" column
+If you go to different grocery stores for different items, I recommend creating this column.
+
+Add a new column and choose "Multi-select" from the dropdown menu. Type in the column name: "Where to buy".
+Click on "Add an option" and start typing to add a grocery store you regularly go to. Hit Enter when finished and add any more stores.
+Again, Notion automatically assigns a color. And again, you can change it by clicking on the name. I chose a color associated with the store branding.
+Now you can go through each row, clicking on the cell in this column to add which stores you'd buy this item from. You can choose multiple stores if you could get it at a few different places.
+
+<img width="312" alt="Screenshot 2024-10-21 at 17 27 42" src="https://github.com/user-attachments/assets/e6f247bf-476e-4b7e-b81b-7c7223387454">
+
 
 ## [Optional] Setting up a formula for price differences
+If you want to have quick access to how much you usually pay for an item, follow this step.
+
+Add a new column and choose "Number" from the dropdown menu. Type in the column name: "Usual price".
+Click on Number format and choose your local currency.
+
+To edit an item's usual price, click on the row in the column, type in the number, and hit Enter. Any number you type in will automatically change to your chosen currency with its symbol and two decimal places.
+Example if you chose US Dollar. If you type in "20" and hit Enter, the number will change to "$20.00".
+
+<img width="289" alt="Screenshot 2024-10-21 at 17 32 34" src="https://github.com/user-attachments/assets/08262ce2-a69a-4f5e-89ca-98e058776574">
+<img width="288" alt="Screenshot 2024-10-21 at 17 32 51" src="https://github.com/user-attachments/assets/2617fa29-a05f-4cfb-9c7b-e8fd07b83d35">
+
+If you're diligent and excited about filling out this column, feel free to add all of these. For me, I just add when I'm at the store or feeling particularly hyped about organization.
+
+Check out this section to see what features I'd like to be added here.
+
+## [Optional] The "Price difference" and "% difference" columns
+Note, the instructions here work if you have two stores that you shop at, and one generally is more expensive. If you want to quickly see the price difference the stores, this is the step for you. You can obviously adjust based on your needs.
+
+Add a new column and choose "Number" from the dropdown menu. Type in the column name: "Price difference".
+Click on Number format and choose your local currency.
+Now add how much more expensive the one store is over the other.
+For example if one store sells bananas for $1.59 and the other for $1.70, you would type in ".11".
+
+Now add another column. But this time choose "Formula" from the dropdown menu and name it "% difference".
+Click on `Edit formula`
+Paste in this formula:
+`round(divide(prop("Price difference"),prop("Usual price"))*10000)/10000`
+Hit `Save`
+How to set the formula without copy/paste, and how it works.
+Click on "Number format" and choose "Percent".
+
+### How to set the formula:
+1. Type in "round" and hit `Enter`
+2. Type in "divide" and hit `Enter`
+3. Click on "Price difference", type a comma, and then click on "Usual price"
+4. Click to the right of the first parenthesis and type in "*10000"
+5. Click to the right of the next parenthesis and type "/10000"
+
+### The why of the formula:
+Let's go through what the functions do, and why we do them.
+
+The first problem: we need to divide one number by another number.
+| The step | The reason |
+| --- | --- |
+| #2 | `divide` is a function with two inputs: the first is divided by the second |
+
+Example
+Usual price: $19.00
+Price difference: $1.53
+After step #2: 8.0526315789%
+
+New problem: division can leave us with a whole load of decimal points
+| The step | The reason |
+| --- | --- |
+| #3 | `round` is a function that rounds a number to the nearest integer |
+
+From our previous example
+After step #3: 0%
+
+New problem: now everything rounds to 0% or 100% 
+| The step | The reason |
+| --- | --- |
+| #4 | Multiplying the value from step #2 by 10000 lets the value be rounded to a helpful number |
+
+From our previous example
+After step #4: 80500%
+
+New problem: now everything rounds to 0% or 100% 
+| The step | The reason |
+| --- | --- |
+| #5 | Dividing the rounded number by 10000 brings it back to its true value, but now rounded to two decimal places |
+
+From our previous example
+After step #5: 8.05%
 
 ## [Optional] Setting up tables for each store
 
