@@ -29,6 +29,8 @@ Your page should now look like this:
 
 <img width="1265" alt="Screenshot 2024-10-18 at 15 43 35" src="https://github.com/user-attachments/assets/a49e9395-553d-4d54-bf1d-e1c4399bf645">
 
+Click where it says "Untitled" to give your Notion page a name. I called mine "Groceries", but feel free to call it whatever you want.
+
 
 ## The columns
 This is where you can pick and choose how much info you want your grocery list to have.
@@ -50,11 +52,46 @@ The rest just give you some more info.
 | % difference | How much more the item costs at another location, as a percentage |
 | Grams | How much you get based on the price |
 
-## Setting up grocery types
+## The "Item" column
+Click on "Name" in the first column and change it to "Item".
 
-## Setting up the checklist
+To add an item, simply click a row and start typing. For example, you could add "Bananas", "Whipped cream", and "Ice cream".
+
+Hot tip: Hit Enter after adding an item to jump to the next row.
+
+## The "Type" column
+Click on "Tags" to open a menu. Change the name to "Type". 
+
+Then click on "Edit property" then "Type". Finally, choose "Select" from the drop-down menu. 
+
+Now click on "Add an option" to type in grocery type. Hit "Enter" when you're finished. For example, you could add "Produce", "Dairy", and "Frozen." I chose my grocery types based on how they're organized at the store. So even though whipped cream and ice cream are both dairy, they're usually not sold in the same spot at the store.
+
+Notion automatically assigns a color to each type. Just click on the type to get a drop-down menu where you can edit the colors. I chose colors that best aligned with the item. Produce = green. Dairy = light gray. Frozen = blue. And so on.
+
+Click on the empty cell in the "Type" column and in the row of one of your items. Then pick from the drop-down menu that shows your list of types.
+
+## The "Checkbox" column
+Now we're going to add a new column. Click on the "+" in the top row to open up a menu and scroll down to choose "Checkbox". Click on "Checkbox" and change the name to whatever you want. I chose to delete the title and leave it empty.
+
+To use this column, you click on the square to add or remove the checkmark. If you already have the item, make sure it has a checkmark. If you need the item from the store, make sure it is empty.
+
+## Arranging your columns
+Let's clean things up. We'll start by rearranging the order of the columns. Click and hold on the title row of a column to move the whole column left or right. Let's drag the checkbox column to the left of "Item", and then "Type" in between those two.
+GIF
+
+Adjust the column width by clicking and holding on the line between the title rows of two columns, and dragging left or right to stretch or shrink the size of the column. Choose whatever width works for you. I recommend making the checkbox row as thin as possible.
 
 ## Setting up how to sort
+Sorting lets you choose how rows automatically look when you add or interact with an item.
+
+Click ⇅ at the top of your database.
+Click on the checkbox column title from the dropdown menu that appears. Leave the order as "Ascending". Now items with no checkmark will appear at the top of your database. This makes it easy to know which items you need to get.
+
+Click on "Add sort" and then choose "Type" from the dropdown menu. Leave the order as "Ascending". Now items will sort by grocery type. Produce will line up by produce, frozen by frozen, etc. Now when you're in the store, you can be a little more effective and systematic by getting all the items from one type while you're in the relevant section.
+
+Finally, click on "Add sort" and choose "Item" from the dropdown menu. Again, leave the order as "Ascending". Now items in each grocery type will be sorted alphabetically.
+
+Make sure the order of the sorts is checkbox, then "Type", then "Item".
 
 ## [Optional] Setting up where to buy
 
