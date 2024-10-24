@@ -15,10 +15,10 @@ Here is an example of what you will be making:
 
 Notion can be a bit overwhelming, so this write-up will hopefully make it only whelming. You're going to use the Database feature to create an easy-to-follow, easy-to-update grocery list.
 
-## Prerequisites
+# Prerequisites
 Before you start, log into Notion or [sign up for an account](https://www.notion.so/help/start-here).
 
-## Setting up your page
+# Setting up your page
 1. Open up Notion.
 2. Head up to the top left and select `Create a new page`.
 
@@ -35,7 +35,7 @@ Your page should now look like this:
 4. Click where it says "Untitled" and give your page a name.
 
 
-## The columns
+# The columns
 This is where you can pick and choose how much info you want your grocery list to have.
 
 The essential columns:
@@ -84,7 +84,7 @@ Click on an empty cell in the "Type" column and pick the relevant type from the 
 
 To use this column, click on the square to add or remove the checkmark. If you already have the item, make sure it has a checkmark. If you need the item from the store, make sure it is empty.
 
-## Arranging your columns
+# Arranging your columns
 Let's clean things up. We'll start by rearranging the order of the columns. 
 
 Adjust the column width by clicking and holding on the line between the title rows of two columns, and dragging left or right to stretch or shrink the size of the column. Choose whatever width works for you. 
@@ -94,7 +94,7 @@ Adjust the column width by clicking and holding on the line between the title ro
 Click and hold on the title row of a column to move the whole column left or right. Drag the checkbox column to the left of "Item", and then "Type" in between those two.
 GIF
 
-## Setting up how to sort
+# Setting up how to sort
 Sorting lets you choose how rows automatically look when you add or interact with an item.
 
 1. Click `⇅` at the top of your database.
@@ -107,7 +107,7 @@ Sorting lets you choose how rows automatically look when you add or interact wit
 
 Make sure the order of the sorts is checkbox, then "Type", then "Item".
 
-## [Optional] The "Where to buy" column
+# [Optional] The "Where to buy" column
 If you go to different grocery stores for different items, create this column.
 
 1. Add a new column and choose "Multi-select" from the dropdown menu.
