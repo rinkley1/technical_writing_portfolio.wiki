@@ -41,7 +41,7 @@ This is where you can pick and choose how much info you want your grocery list t
 The essential columns:
 | Column | Description |
 | --- | --- |
-| [Item](https://github.com/rinkley1/technical_writing_portfolio/wiki/How-to-use-Notion-for-grocery-lists/_edit#the-item-column) | The grocery items |
+| [Item](https://github.com/rinkley1/technical_writing_portfolio/wiki/How-to-use-Notion-for-grocery-lists/#the-item-column) | The grocery items |
 | [Type](https://github.com/rinkley1/technical_writing_portfolio/wiki/How-to-use-Notion-for-grocery-lists/_edit#the-type-column) | The type of grocery, usually where you'll find the item in the store |
 | [Checkbox](https://github.com/rinkley1/technical_writing_portfolio/wiki/How-to-use-Notion-for-grocery-lists/_edit#the-checkbox-column) | Tells you if you need to buy an item of not. Unchecked = item you need. Checked = item you don't need. |
 
