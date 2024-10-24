@@ -4,7 +4,7 @@ _Read time: 3 minutes_
 
 # What you'll be making
 In this walkthrough, you're going to make a grocery list that gives you:
-1. Reusable list of things you buy
+1. A reusable list of things you buy
 2. Items in list can be added to or removed from a current grocery list
 3. Items are easy to find in the list, including being sorted alphabetically
 
