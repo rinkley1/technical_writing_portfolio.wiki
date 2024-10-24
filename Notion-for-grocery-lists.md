@@ -1,6 +1,6 @@
 > Note from the author: I've been on the lookout for a tool that lets me create a grocery list that actually helps me before and during a grocery run. I dug into a bunch of notes and "productivity" apps. I landed on Notion. And so far,  I really like it. It's not perfect, but it's really close.
 
-_Read time: 3 minutes_
+_Read time: 8 minutes_
 
 # What you'll be making
 You're going to make a grocery list with three key features:
@@ -14,11 +14,8 @@ Here is an example of what you will be making:
 <br><br>  <!-- This adds extra space -->
 Notion can be a bit overwhelming, so this write-up will hopefully make it only whelming. You're going to use the Database feature to create an easy-to-follow, easy-to-update grocery list.
 
-# Prerequisites
-Before you start, log into Notion or [sign up for an account](https://www.notion.so/help/start-here).
-
-# Setting up your page
-1. Open up Notion.
+# Getting started
+1. Log into Notion or [sign up for an account](https://www.notion.so/help/start-here)
 2. Head up to the top left and select `Create a new page`.
 
 <img width="366" alt="Screenshot 2024-10-18 at 15 44 08" src="https://github.com/user-attachments/assets/cce2cdc0-5dde-4424-a7ec-81a7c58072c0">
