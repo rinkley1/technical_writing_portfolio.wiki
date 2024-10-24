@@ -107,7 +107,7 @@ Sorting lets you choose how rows automatically look when you add or interact wit
 
 Make sure the order of the sorts is checkbox, then "Type", then "Item".
 
-# The optional columns
+# The optional columns and filters
 
 ## The "Where to buy" column
 If you go to different grocery stores for different items, create this column.
@@ -162,7 +162,7 @@ For example if one store sells bananas for $1.59 and the other for $1.70, you wo
 
 Read up on how this formula works
 
-## [Optional] Setting up tables for each store
+## Tables with filters by store
 If you want a way to see only what you need from a certain store, follows these steps.
 
 1. Right click on `Table` along the top of your database and select `Rename`. This list will be your master list of all your groceries.
