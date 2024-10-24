@@ -1,4 +1,4 @@
-Let's go through what the functions do, and why we do them. For this we'll use an example with a "Usual price" of $4.99 and a "Price difference" of $0.45.
+Let's go through what each part of the function does, and why we do it. For this we'll use an example with a "Usual price" of $4.99 and a "Price difference" of $0.45.
 
 The goal: divide one number by another.
 | Step #1 | The reason |
