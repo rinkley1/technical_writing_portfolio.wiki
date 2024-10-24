@@ -50,8 +50,8 @@ The optional columns:
 | --- | --- |
 | [Where to buy](https://github.com/rinkley1/technical_writing_portfolio/wiki/Notion-for-grocery-lists#the-where-to-buy-column) | The grocery stores you can get the item at |
 | [Usual price](https://github.com/rinkley1/technical_writing_portfolio/wiki/Notion-for-grocery-lists#the-usual-price-column) | How much the item usually costs |
-| [Price difference](https://github.com/rinkley1/technical_writing_portfolio/wiki/How-to-use-Notion-for-grocery-lists/_edit#the-price-difference-column) | How much more the item costs at another location |
-| % difference | How much more the item costs at another location, as a percentage |
+| [Price difference](https://github.com/rinkley1/technical_writing_portfolio/wiki/Notion-for-grocery-lists#the-price-difference-and--difference-columns) | How much more the item costs at another location |
+| [% difference](https://github.com/rinkley1/technical_writing_portfolio/wiki/Notion-for-grocery-lists#the-price-difference-and--difference-columns) | How much more the item costs at another location, as a percentage |
 
 ## The "Item" column
 1. Click on "Name" in the first column and change it to "Item".
