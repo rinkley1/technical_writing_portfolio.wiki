@@ -184,7 +184,7 @@ There's a few features I would like to see added. Like a way to source current p
 
 You could probably do a lot more things with this. That's great. Go for it. Let me know if you have any cool adds or suggestions.
 
-# Breaking down the formula
+# Appendix: Breaking down the formula
 Let's go through what each part of the function does, and why we do it. For this we'll use an example with a "Usual price" of $4.99 and a "Price difference" of $0.45.
 
 The goal: divide one number by another.
