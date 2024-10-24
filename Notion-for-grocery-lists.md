@@ -22,15 +22,15 @@ Before you start, log into Notion or [sign up for an account](https://www.notion
 2. Head up to the top left and select `Create a new page`.
 
 <img width="366" alt="Screenshot 2024-10-18 at 15 44 08" src="https://github.com/user-attachments/assets/cce2cdc0-5dde-4424-a7ec-81a7c58072c0">
-
+<br><br>  <!-- This adds extra space -->
 3. Go to the three-dot menu icon and choose `Table`.
 
 <img width="657" alt="Screenshot 2024-10-18 at 15 37 42" src="https://github.com/user-attachments/assets/0386b1a1-6054-4338-9651-4b423771232e">
-
+<br><br>  <!-- This adds extra space -->
 Your page should now look like this:
 
 <img width="1265" alt="Screenshot 2024-10-18 at 15 43 35" src="https://github.com/user-attachments/assets/a49e9395-553d-4d54-bf1d-e1c4399bf645">
-
+<br><br>  <!-- This adds extra space -->
 4. Click where it says "Untitled" and give your page a name.
 
 
@@ -120,8 +120,7 @@ Again, Notion automatically assigns a color. And again, you can change it by cli
 5. Now go through each row, clicking on the cell in this column to add which stores you'd buy this item from. You can choose multiple stores if you could get it at a few different places.
 
 <img width="312" alt="Screenshot 2024-10-21 at 17 27 42" src="https://github.com/user-attachments/assets/e6f247bf-476e-4b7e-b81b-7c7223387454">
-
-
+<br><br>  <!-- This adds extra space -->
 ## The "Usual price" column
 If you want to have quick access to how much you usually pay for an item, do this step.
 
@@ -136,7 +135,7 @@ For example if you chose US Dollar: If you type in "20" and hit `Enter`, the num
 
 <img width="289" alt="Screenshot 2024-10-21 at 17 32 34" src="https://github.com/user-attachments/assets/08262ce2-a69a-4f5e-89ca-98e058776574">
 <img width="288" alt="Screenshot 2024-10-21 at 17 32 51" src="https://github.com/user-attachments/assets/2617fa29-a05f-4cfb-9c7b-e8fd07b83d35">
-
+<br><br>  <!-- This adds extra space -->
 If you're diligent and excited about filling out this column, feel free to add all of these. For me, I just add when I'm at the store or feeling particularly hyped about organization.
 
 Check out this section to see what features I'd like to be added here.
