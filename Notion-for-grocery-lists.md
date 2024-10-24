@@ -162,7 +162,7 @@ For example if one store sells bananas for $1.59 and the other for $1.70, you wo
 
 Read up on how this formula works
 
-## Tables with filters by store
+## Tables filtered by store
 If you want a way to see only what you need from a certain store, follows these steps.
 
 1. Right click on `Table` along the top of your database and select `Rename`. This list will be your master list of all your groceries.
