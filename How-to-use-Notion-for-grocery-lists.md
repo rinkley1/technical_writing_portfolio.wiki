@@ -107,7 +107,9 @@ Sorting lets you choose how rows automatically look when you add or interact wit
 
 Make sure the order of the sorts is checkbox, then "Type", then "Item".
 
-# [Optional] The "Where to buy" column
+# The optional columns
+
+## The "Where to buy" column
 If you go to different grocery stores for different items, create this column.
 
 1. Add a new column and choose "Multi-select" from the dropdown menu.
@@ -121,7 +123,7 @@ Again, Notion automatically assigns a color. And again, you can change it by cli
 <img width="312" alt="Screenshot 2024-10-21 at 17 27 42" src="https://github.com/user-attachments/assets/e6f247bf-476e-4b7e-b81b-7c7223387454">
 
 
-## [Optional] Setting up a formula for price differences
+## The "Usual price" column
 If you want to have quick access to how much you usually pay for an item, do this step.
 
 1. Add a new column and choose `Number` from the dropdown menu.
@@ -140,7 +142,7 @@ If you're diligent and excited about filling out this column, feel free to add a
 
 Check out this section to see what features I'd like to be added here.
 
-## [Optional] The "Price difference" and "% difference" columns
+## The "Price difference" and "% difference" columns
 Note, the instructions here work if you have two stores that you shop at, and one generally is more expensive. If you want to quickly see the price difference the stores, this is the step for you. You can obviously adjust based on your needs.
 
 1. Add a new column and choose `Number` from the dropdown menu.
@@ -179,12 +181,12 @@ Now we are going to add a filter.
 9. From the new drop-down menu, choose the store that matches what you named the current table.
 10. Do steps 3-9 for every store.
 
-## A few thoughts from the author
-There's a few features I like to see added. Like a way to source current prices from the stores and the option to increase the size of the checkbox on mobile. Maybe this already exists, but it would be cool if when you check a box, Notion adds the prices to a separate table. That table becomes a budgeting tool.
+# A final few thoughts from the author
+There's a few features I would like to see added. Like a way to source current prices from the stores and the option to increase the size of the checkbox on mobile. Maybe this already exists, but it would be cool if when you check a box, Notion adds the prices to a separate table. That table becomes a budgeting tool.
 
 You could probably do a lot more things with this. That's great. Go for it. Let me know if you have any cool adds or suggestions.
 
-## Breaking down the formula
+# Breaking down the formula
 Let's go through what each part of the function does, and why we do it. For this we'll use an example with a "Usual price" of $4.99 and a "Price difference" of $0.45.
 
 The goal: divide one number by another.
