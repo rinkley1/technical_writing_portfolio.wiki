@@ -47,13 +47,13 @@ The essential columns:
 The optional columns:
 | Column | Description |
 | --- | --- |
-| [Where to buy](https://github.com/rinkley1/technical_writing_portfolio/wiki/Notion-for-grocery-lists#the-where-to-buy-column) | The grocery stores you can get the item at |
+| [Where to buy](https://github.com/rinkley1/technical_writing_portfolio/wiki/Notion-for-grocery-lists#the-where-to-buy-column) | The grocery stores where you buy items |
 | [Usual price](https://github.com/rinkley1/technical_writing_portfolio/wiki/Notion-for-grocery-lists#the-usual-price-column) | How much the item usually costs |
 | [Price difference](https://github.com/rinkley1/technical_writing_portfolio/wiki/Notion-for-grocery-lists#the-price-difference-and--difference-columns) | How much more the item costs at another location |
 | [% difference](https://github.com/rinkley1/technical_writing_portfolio/wiki/Notion-for-grocery-lists#the-price-difference-and--difference-columns) | How much more the item costs at another location, as a percentage |
 
 ## The "Item" column
-1. Click on "Name" in the first column and change it to "Item".
+1. Click on the header "Name" in the first column and change it to "Item".
 
 1. To add an item, simply click a row and start typing. For example, you could add "Bananas", "Whipped cream", and "Ice cream".
 
@@ -79,32 +79,35 @@ Click on an empty cell in the "Type" column and pick the relevant type from the 
 
 1. Scroll down to choose `Checkbox`.
 
-1. Click on "Checkbox", then delete the title and leave it empty.
+1. Highlight the name "Checkbox", then delete it and leave it empty.
 
 To use this column, click on the square to add or remove the checkmark. If you already have the item, make sure it has a checkmark. If you need the item from the store, make sure it is empty.
 
 # Arranging your columns
 Let's clean things up. We'll start by rearranging the order of the columns. 
 
-Adjust the column width by clicking and holding on the line between the title rows of two columns, and dragging left or right to stretch or shrink the size of the column. Choose whatever width works for you. 
+Adjust the column width by clicking and holding on the line between the header cells of two columns, and dragging left or right to stretch or shrink the size of the column. Choose whatever width works for you. 
 
 🔥 Hot tip: Make the checkbox row as thin as possible.
 
-Click and hold on the title row of a column to move the whole column left or right. Drag the checkbox column to the left of "Item", and then "Type" in between those two.
+Click and hold on the header row of a column to move the whole column left or right. Drag the checkbox column to the left of "Item", and then "Type" in between those two.
 GIF
 
 # Setting up an auto sort
 Sorting lets you choose how rows automatically look when you add or interact with an item.
 
 1. Click `⇅` at the top of your database.
-2. Click on the checkbox column title from the dropdown menu that appears. Leave the order as "Ascending".
+2. Click on `Checkbox` from the drop-down menu that appears. Leave the order as `Ascending`.
+
     Now items with no checkmark will appear at the top of your database. This makes it easy to know which items you need to get.
-3. Click on `Add sort` and then choose `Type` from the dropdown menu. Leave the order as "Ascending".
+3. Click on `Add sort` and then choose `Type` from the drop-down menu. Leave the order as `Ascending`.
+
     Now items will sort by grocery type. Produce will line up by produce, frozen by frozen, etc.
 
 🤔 Why do this? Now when you're in the store, you can be a little more effective and systematic by getting all the items from one type while you're in the relevant store section.
 
-4. Finally, click on "Add sort" and choose "Item" from the dropdown menu. Again, leave the order as "Ascending".
+4. Finally, click on `Add sort` and choose `Item` from the drop-down menu. Again, leave the order as `Ascending`.
+    
     Now items in each grocery type will be sorted alphabetically.
 
 Make sure the order of the sorts is checkbox, then "Type", then "Item".
@@ -114,9 +117,9 @@ Make sure the order of the sorts is checkbox, then "Type", then "Item".
 ## The "Where to buy" column
 If you go to different grocery stores for different items, create this column.
 
-1. Add a new column and choose "Multi-select" from the dropdown menu.
-1. Type in the column name: `Where to buy`.
-1. Click on "Add an option" and start typing to add a grocery store you regularly go to. Hit `Enter` when finished.
+1. Add a new column and choose `Multi-select` from the drop-down menu.
+1. Type in the column name: "Where to buy".
+1. Click on `Add an option` and start typing to add a grocery store you regularly go to. Hit `Enter` when finished.
 1. Add any other stores.
 
 Again, Notion automatically assigns a color. And again, you can change it by clicking on the name. I chose a color associated with the store branding.
@@ -127,7 +130,7 @@ Again, Notion automatically assigns a color. And again, you can change it by cli
 ## The "Usual price" column
 If you want to have quick access to how much you usually pay for an item, do this step.
 
-1. Add a new column and choose `Number` from the dropdown menu.
+1. Add a new column and choose `Number` from the drop-down menu.
 1. Type in the column name: "Usual price".
 1. Click on Number format and choose your local currency.
 1. To edit an item's usual price, click on the row in the column, type in the number, and hit `Enter`.
@@ -146,20 +149,20 @@ Check out this section to see what features I'd like to be added here.
 ## The "Price difference" and "% difference" columns
 Note, the instructions here work if you have two stores that you shop at, and one generally is more expensive. If you want to quickly see the price difference the stores, this is the step for you. You can obviously adjust based on your needs.
 
-1. Add a new column and choose `Number` from the dropdown menu.
+1. Add a new column and choose `Number` from the drop-down menu.
 1. Type in the column name: "Price difference".
 1. Click on `Number format` and choose your local currency.
 1. Now add how much more expensive the one store is over the other.
 
 For example if one store sells bananas for $1.59 and the other for $1.70, you would type in ".11".
 
-1. Now add another column. This time, choose `Formula` from the dropdown menu.
+1. Now add another column. This time, choose `Formula` from the drop-down menu.
 1. Name this column "% difference".
 1. Click on `Edit formula`.
 1. Where it says `Your formula`, paste in this formula:
 `round(divide(prop("Price difference"),prop("Usual price"))*10000)/10000`
 5. Hit `Save`.
-6. Click on "Number format" and choose "Percent".
+6. Click on "Number format" and choose `Percent`.
 
 Read up on how this formula works
 
@@ -169,7 +172,7 @@ If you want a way to see only what you need from a certain store, follows these 
 1. Right click on `Table` along the top of your database and select `Rename`. This list will be your master list of all your groceries.
 1. Give it a name, like "All groceries".
 1. Click the `+` next to Table along the top of your database.
-1. From the dropdown menu, choose `Table`.
+1. From the drop-down menu, choose `Table`.
 
 This creates a duplicate of your table, and what you do to one effects the other. Sorts and filters do not effect other tables.
 
