@@ -7,7 +7,7 @@ You'll find writing for tools I use and rulebooks for card games I've developed.
 Head over [here](https://cargocollective.com/ryaninkley) if you want to see my copy and creative writing portfolio.
 
 # Table of contents
-1. Notion for grocery lists
+1. [Notion for grocery lists](https://github.com/rinkley1/technical_writing_portfolio/wiki/Notion-for-grocery-lists)
 2. The Tacommandments | Rulebook for the card game "Holy Taco"
 3. How to: Fantasy Baseball Records Program in Python
 
