@@ -128,6 +128,7 @@ Again, Notion automatically assigns a color. And again, you can change it by cli
 
 <img width="312" alt="Screenshot 2024-10-21 at 17 27 42" src="https://github.com/user-attachments/assets/e6f247bf-476e-4b7e-b81b-7c7223387454">
 <br><br>  <!-- This adds extra space -->
+
 ## The "Usual price" column
 If you want to have quick access to how much you usually pay for an item, do this step.
 
@@ -144,8 +145,6 @@ For example if you chose US Dollar: If you type in "20" and hit `Enter`, the num
 <img width="288" alt="Screenshot 2024-10-21 at 17 32 51" src="https://github.com/user-attachments/assets/2617fa29-a05f-4cfb-9c7b-e8fd07b83d35">
 <br><br>  <!-- This adds extra space -->
 If you're diligent and excited about filling out this column, feel free to add all of these. For me, I just add when I'm at the store or feeling particularly hyped about organization.
-
-Check out this section to see what features I'd like to be added here.
 
 ## The "Price difference" and "% difference" columns
 Note, the instructions here work if you have two stores that you shop at, and one generally is more expensive. If you want to quickly see the price difference the stores, this is the step for you. You can obviously adjust based on your needs.
