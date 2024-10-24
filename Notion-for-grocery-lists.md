@@ -57,10 +57,10 @@ The optional columns:
 
 1. To add an item, simply click a row and start typing. For example, you could add "Bananas", "Whipped cream", and "Ice cream".
 
-🔥 Hot tip: Hit Enter after adding an item to jump to the next row.
+🔥 Hot tip: Hit `Enter` after adding an item to jump to the next row.
 
 ## The "Type" column
-1. Click on "Tags" to open a menu. Change the name to "Type". 
+1. Click on the column name "Tags" to open a menu. Change the name to "Type". 
 
 1. Then click on `Edit property` then "Type". Finally, choose `Select` from the drop-down menu. 
 
@@ -77,7 +77,7 @@ Click on an empty cell in the "Type" column and pick the relevant type from the 
 
 1. Click on the `+` in the top row to open up a menu.
 
-1. Scroll down to choose "Checkbox".
+1. Scroll down to choose `Checkbox`.
 
 1. Click on "Checkbox", then delete the title and leave it empty.
 
@@ -93,16 +93,19 @@ Adjust the column width by clicking and holding on the line between the title ro
 Click and hold on the title row of a column to move the whole column left or right. Drag the checkbox column to the left of "Item", and then "Type" in between those two.
 GIF
 
-# Setting up how to sort
+# Setting up an auto sort
 Sorting lets you choose how rows automatically look when you add or interact with an item.
 
 1. Click `⇅` at the top of your database.
-2. Click on the checkbox column title from the dropdown menu that appears. Leave the order as "Ascending". Now items with no checkmark will appear at the top of your database. This makes it easy to know which items you need to get.
-3. Click on "Add sort" and then choose "Type" from the dropdown menu. Leave the order as "Ascending". Now items will sort by grocery type. Produce will line up by produce, frozen by frozen, etc.
+2. Click on the checkbox column title from the dropdown menu that appears. Leave the order as "Ascending".
+    Now items with no checkmark will appear at the top of your database. This makes it easy to know which items you need to get.
+3. Click on `Add sort` and then choose `Type` from the dropdown menu. Leave the order as "Ascending".
+    Now items will sort by grocery type. Produce will line up by produce, frozen by frozen, etc.
 
 🤔 Why do this? Now when you're in the store, you can be a little more effective and systematic by getting all the items from one type while you're in the relevant store section.
 
-4. Finally, click on "Add sort" and choose "Item" from the dropdown menu. Again, leave the order as "Ascending". Now items in each grocery type will be sorted alphabetically.
+4. Finally, click on "Add sort" and choose "Item" from the dropdown menu. Again, leave the order as "Ascending".
+    Now items in each grocery type will be sorted alphabetically.
 
 Make sure the order of the sorts is checkbox, then "Type", then "Item".
 
@@ -113,7 +116,7 @@ If you go to different grocery stores for different items, create this column.
 
 1. Add a new column and choose "Multi-select" from the dropdown menu.
 1. Type in the column name: `Where to buy`.
-1. Click on "Add an option" and start typing to add a grocery store you regularly go to. Hit Enter when finished.
+1. Click on "Add an option" and start typing to add a grocery store you regularly go to. Hit `Enter` when finished.
 1. Add any other stores.
 
 Again, Notion automatically assigns a color. And again, you can change it by clicking on the name. I chose a color associated with the store branding.
