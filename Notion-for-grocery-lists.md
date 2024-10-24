@@ -66,7 +66,7 @@ The optional columns:
 
 1. Now click on `Add an option` to type in grocery type. Hit `Enter` when you're finished.
 
-<span style="opacity:0.5">For example, you could add "Produce", "Dairy", and "Frozen."</span>
+    For example, you could add "Produce", "Dairy", and "Frozen."
 1. Notion automatically assigns a color to each type. Just click on the type to get a drop-down menu where you can edit the colors. 
 
 🔥 Hot tip: Choose colors that best align with the item. Produce = green. Dairy = light gray. Frozen = blue. And so on.
