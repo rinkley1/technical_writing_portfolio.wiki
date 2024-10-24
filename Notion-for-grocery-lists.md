@@ -47,7 +47,7 @@ The essential columns:
 The optional columns:
 | Column | Description |
 | --- | --- |
-| [Where to buy](https://github.com/rinkley1/technical_writing_portfolio/wiki/Notion-for-grocery-lists#the-where-to-buy-column) | The grocery stores where you buy items |
+| [Where to buy](https://github.com/rinkley1/technical_writing_portfolio/wiki/Notion-for-grocery-lists#the-where-to-buy-column) | The grocery stores where you buy the item |
 | [Usual price](https://github.com/rinkley1/technical_writing_portfolio/wiki/Notion-for-grocery-lists#the-usual-price-column) | How much the item usually costs |
 | [Price difference](https://github.com/rinkley1/technical_writing_portfolio/wiki/Notion-for-grocery-lists#the-price-difference-and--difference-columns) | How much more the item costs at another location |
 | [% difference](https://github.com/rinkley1/technical_writing_portfolio/wiki/Notion-for-grocery-lists#the-price-difference-and--difference-columns) | How much more the item costs at another location, as a percentage |
@@ -64,13 +64,14 @@ The optional columns:
 
 1. Then click on `Edit property` then "Type". Finally, choose `Select` from the drop-down menu. 
 
-1. Now click on `Add an option` to type in grocery type. Hit `Enter` when you're finished. For example, you could add "Produce", "Dairy", and "Frozen."
+1. Now click on `Add an option` to type in grocery type. Hit `Enter` when you're finished.
 
+<span style="opacity:0.5">For example, you could add "Produce", "Dairy", and "Frozen."</span>
 1. Notion automatically assigns a color to each type. Just click on the type to get a drop-down menu where you can edit the colors. 
 
 🔥 Hot tip: Choose colors that best align with the item. Produce = green. Dairy = light gray. Frozen = blue. And so on.
 
-Click on an empty cell in the "Type" column and pick the relevant type from the drop-down menu.
+5. Click on an empty cell in the "Type" column and pick the relevant type from the drop-down menu.
 
 ## The "Checkbox" column
 1. Now you're going to add a new column.
