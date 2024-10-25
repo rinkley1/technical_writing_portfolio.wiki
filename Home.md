@@ -9,7 +9,7 @@ Head over [here](https://cargocollective.com/ryaninkley) if you want to see my c
 # Table of contents
 1. [Notion for grocery lists](https://github.com/rinkley1/technical_writing_portfolio/wiki/Notion-for-grocery-lists)
 2. [The Tacommandments | Rulebook for the card game "Holy Taco"](https://github.com/rinkley1/technical_writing_portfolio/wiki/The-Tacommandments)
-3. [How to: Fantasy Baseball Records Program in Python](https://github.com/rinkley1/fantasy-baseball)
+3. [Fantasy Baseball Records Program in Python](https://github.com/rinkley1/fantasy-baseball)
 
 If you dig around you might stumble on some of my coding projects in Python.
 
