@@ -11,7 +11,7 @@ Head over [here](https://cargocollective.com/ryaninkley) if you want to see my c
 2. [The Tacommandments | Rulebook for the card game "Holy Taco"](https://github.com/rinkley1/technical_writing_portfolio/wiki/The-Tacommandments)
 3. [Fantasy Baseball Records Program in Python](https://github.com/rinkley1/fantasy-baseball)
 
-If you dig around you might stumble on some of my coding projects in Python.
+If you dig around you might stumble on some of my other coding projects in Python.
 
 Thanks for stopping by. Hope you have a lovely day.
 
