@@ -1,5 +1,5 @@
 # What am I looking at?
-That's right. I'm also a game designer. And here is the rulebook to my first game — written and designed by yours truly.
+That's right. I'm also a game designer. And here is the rulebook to my first game — written and designed by yours truly. I also designed the cards.
 
 Introducing: **_Holy Taco_**. A card game for taco addicts.
 
