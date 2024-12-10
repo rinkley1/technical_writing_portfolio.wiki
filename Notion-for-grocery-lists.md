@@ -1,4 +1,4 @@
-> Note from the author: I've been on the lookout for a tool that lets me create a grocery list that actually helps me before and during a grocery run. I dug into a bunch of notes and "productivity" apps. I landed on Notion. And so far,  I really like it. It's not perfect, but it's really close.
+> Note from the author: I've been on the lookout for a tool that lets me create a grocery list that actually helps me before and during a grocery run. I dug into a bunch of notes and "productivity" apps. I landed on Notion. And so far, I really like it. It's not perfect, but it's really close.
 
 _Read time: 8 minutes_
 
@@ -59,7 +59,9 @@ The optional columns:
 ## The "Type" column
 1. Click on the column name "Tags" to open a menu. Change the name to "Type". 
 
-1. Then click on `Edit property` then "Type". Finally, choose `Select` from the drop-down menu. 
+1. Then click on `Edit property` then "Type". Finally, choose `Select` from the drop-down menu.
+
+1. Click on `Sort` and choose `Alphabetical` from the drop-down menu.
 
 1. Now click on `Add an option` to type in grocery type. Hit `Enter` when you're finished.
 
