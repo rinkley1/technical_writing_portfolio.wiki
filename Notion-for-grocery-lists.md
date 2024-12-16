@@ -20,7 +20,7 @@ Notion can be a bit overwhelming, so this write-up will hopefully make it only w
 
 <img width="366" alt="Screenshot 2024-10-18 at 15 44 08" src="https://github.com/user-attachments/assets/cce2cdc0-5dde-4424-a7ec-81a7c58072c0">
 <br><br>  <!-- This adds extra space -->
-3. Go to the three-dot menu icon and choose `Table`.
+3. Go to the suggested page options and choose `Table`.
 
 <img width="657" alt="Screenshot 2024-10-18 at 15 37 42" src="https://github.com/user-attachments/assets/0386b1a1-6054-4338-9651-4b423771232e">
 <br><br>  <!-- This adds extra space -->
@@ -50,16 +50,17 @@ The optional columns:
 | [% difference](https://github.com/rinkley1/technical_writing_portfolio/wiki/Notion-for-grocery-lists#the-price-difference-and--difference-columns) | How much more the item costs at another location, as a percentage |
 
 ## The "Item" column
-1. Click on the header "Name" in the first column and change it to "Item".
+1. Click the column header where it says "Name" and change the name to "Item".
 
 1. To add an item, simply click a row where it says `+ New page` and start typing. For example, you could add "Bananas", "Whipped cream", and "Ice cream".
 
-🔥 Hot tip: Hit `Enter` after adding an item to jump to the next row.
+Your page could look like this:
+((IMAGE))
 
 ## The "Type" column
-1. Click on the column name "Tags" to open a menu. Change the name to "Type". 
+1. Now you're going to add a new column. Click on the column header with a `+` to open a drop-down menu. Choose `Select`.
 
-1. Then click on `Edit property` then "Type". Finally, choose `Select` from the drop-down menu.
+1. Change the name to "Type".
 
 1. Click on `Sort` and choose `Alphabetical` from the drop-down menu.
 
@@ -73,40 +74,41 @@ The optional columns:
 5. Click on an empty cell in the "Type" column and pick the relevant type from the drop-down menu.
 
 ## The "Checkbox" column
-1. Now you're going to add a new column.
-
-1. Click on the `+` in the top row to open up a menu.
+1. Time for a new column. Click on the `+` in the column header to open up the menu.
 
 1. Scroll down to choose `Checkbox`.
 
-1. Highlight the name "Checkbox", then delete it and leave it empty.
+1. Delete the name "Checkbox", and leave `Property name` empty.
 
 To use this column, click on the square to add or remove the checkmark. If you already have the item, make sure it has a checkmark. If you need the item from the store, make sure it is empty.
 
 # Arranging your columns
 Let's clean things up. We'll start by rearranging the order of the columns. 
 
-Adjust the column width by clicking and holding on the line between the header cells of two columns, and dragging left or right to stretch or shrink the size of the column. Choose whatever width works for you. 
+Adjust the column width by clicking and holding on the line between the header cells of two columns, and dragging left or right to stretch or shrink the size of the column. Choose whatever width works for you.
 
 🔥 Hot tip: Make the checkbox row as thin as possible.
 
+((GIF))
+
 Click and hold on the header row of a column to move the whole column left or right. Drag the checkbox column to the left of "Item", and then "Type" in between those two.
-GIF
+((GIF))
 
 # Setting up an auto sort
 Sorting lets you choose how rows automatically look when you add or interact with an item.
 
 1. Click `⇅` at the top of your database.
-2. Click on `Checkbox` from the drop-down menu that appears. Leave the order as `Ascending`.
+2. Click on the checkbox from the drop-down menu that appears.
+3. Leave the order as `Ascending`.
 
     Now items with no checkmark will appear at the top of your database. This makes it easy to know which items you need to get.
-3. Click on `Add sort` and then choose `Type` from the drop-down menu. Leave the order as `Ascending`.
+4. Click on `Add sort` and then choose `Type` from the drop-down menu. Leave the order as `Ascending`.
 
     Now items will sort by grocery type. Produce will line up by produce, frozen by frozen, etc.
 
 🤔 Why do this? Now when you're in the store, you can be a little more effective and systematic by getting all the items from one type while you're in the relevant store section.
 
-4. Finally, click on `Add sort` and choose `Item` from the drop-down menu. Again, leave the order as `Ascending`.
+5. Finally, click on `Add sort` and choose `Item` from the drop-down menu. Again, leave the order as `Ascending`.
     
     Now items in each grocery type will be sorted alphabetically.
 
@@ -160,7 +162,7 @@ For example if one store sells bananas for $1.59 and the other for $1.70, you wo
 1. Click on `Edit formula`.
 1. Where it says `Your formula`, paste in this formula:
 `round(divide(prop("Price difference"),prop("Usual price"))*10000)/10000`
-5. Hit `Save`.
+5. Click `Save`.
 6. Click on "Number format" and choose `Percent`.
 
 Read up on how this formula works
@@ -168,19 +170,19 @@ Read up on how this formula works
 ## Tables filtered by store
 If you want a way to see only what you need from a certain store, follows these steps.
 
-1. Right click on `Table` along the top of your database and select `Rename`. This list will be your master list of all your groceries.
+1. Click on `Table` along the top of your database and select `Rename`. This list will be your master list of all your groceries.
 1. Give it a name, like "All groceries".
-1. Click the `+` next to Table along the top of your database.
+1. Click the `+` next to `Table` along the top of your database.
 1. From the drop-down menu, choose `Table`.
 
-This creates a duplicate of your table, and what you do to one effects the other. Sorts and filters do not effect other tables.
+This creates a duplicate copy of your table, and what you do to one effects the other. Sorts and filters do not effect other tables.
 
 5. Give this table the name of one of your grocery stores, like "Target".
 6. Create the same sort that you made for your main list.
 
 Now we are going to add a filter.
 7. Click the filter icon at the top of your database.
-8. Choose `Multi-select` from the drop-down menu.
+8. Choose `Where to buy` from the drop-down menu.
 9. From the new drop-down menu, choose the store that matches what you named the current table.
 10. Do steps 3-9 for every store.
 
