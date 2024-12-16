@@ -52,7 +52,7 @@ The optional columns:
 ## The "Item" column
 1. Click on the header "Name" in the first column and change it to "Item".
 
-1. To add an item, simply click a row and start typing. For example, you could add "Bananas", "Whipped cream", and "Ice cream".
+1. To add an item, simply click a row where it says `+ New page` and start typing. For example, you could add "Bananas", "Whipped cream", and "Ice cream".
 
 🔥 Hot tip: Hit `Enter` after adding an item to jump to the next row.
 
