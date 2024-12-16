@@ -10,7 +10,8 @@ You're going to make a grocery list with three key features:
 
 Here is an example of what you will be making:
 
-<img width="500" alt="Screenshot 2024-10-18 at 17 01 41" src="https://github.com/user-attachments/assets/44f466b5-2ebd-45e2-a4ac-4d010b8f0e74">
+
+<img width="500" alt="Screenshot 2024-10-18 at 17 01 41" src="https://github.com/user-attachments/assets/4c740169-8671-42bb-ac78-daf2c0e56c46">
 <br><br>  <!-- This adds extra space -->
 Notion can be a bit overwhelming, so this write-up will hopefully make it only whelming. You're going to use the Database feature to create an easy-to-follow, easy-to-update grocery list.
 
