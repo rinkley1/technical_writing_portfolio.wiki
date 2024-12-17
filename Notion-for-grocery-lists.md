@@ -10,8 +10,8 @@ You're going to make a grocery list with three key features:
 
 Here is an example of what you'll be making:
 
-    <img width="750" src="https://github.com/user-attachments/assets/70b465cc-6168-4d18-b4a6-df440ed5e0b0">
-
+<img width="750" src="https://github.com/user-attachments/assets/70b465cc-6168-4d18-b4a6-df440ed5e0b0">
+<br><br>
 Notion can be a bit overwhelming, so this write-up will hopefully make it only whelming. You're going to use the Database feature to create an easy-to-follow, easy-to-update grocery list.
 
 # Getting started
@@ -66,7 +66,7 @@ The optional columns:
     <img width="750" src="https://github.com/user-attachments/assets/aa64b78d-2ce6-4071-bb0c-1e77bf3d8b37">
 1. Notion automatically assigns a color to each option. Just click on an option to get a drop-down menu where you can edit the colors. 
 
-    🔥 Hot tip: Choose colors that best align with the type. Produce = green. Dairy = light gray. Frozen = blue. And so on.
+    > 🔥 Hot tip: Choose colors that best align with the type. Produce = green. Dairy = light gray. Frozen = blue. And so on.
 
 1. Click on an empty cell in the "Type" column and pick the relevant type from the drop-down menu.
 
