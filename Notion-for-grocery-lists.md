@@ -8,28 +8,19 @@ You're going to make a grocery list with three key features:
 2. Items in list that can be added to or removed from a current grocery list
 3. Items are easy to find in the list, including being sorted alphabetically
 
-Here is an example of what you will be making:
+Here is an example of what you'll be making:
 
+    <img width="750" src="https://github.com/user-attachments/assets/70b465cc-6168-4d18-b4a6-df440ed5e0b0">
 
-<img width="500" alt="Screenshot 2024-10-18 at 17 01 41" src="https://github.com/user-attachments/assets/4c740169-8671-42bb-ac78-daf2c0e56c46">
-<br><br>  <!-- This adds extra space -->
 Notion can be a bit overwhelming, so this write-up will hopefully make it only whelming. You're going to use the Database feature to create an easy-to-follow, easy-to-update grocery list.
 
 # Getting started
-1. Log into Notion or [sign up for an account](https://www.notion.so/help/start-here)
-2. Head up to the top left and select `Create a new page`.
+1. Log into Notion or [sign up for an account](https://www.notion.so/help/start-here).
+1. Create a new page.
+1. Go to the suggested page options and choose `Table`.
 
-<img width="366" alt="Screenshot 2024-10-18 at 15 44 08" src="https://github.com/user-attachments/assets/cce2cdc0-5dde-4424-a7ec-81a7c58072c0">
-<br><br>  <!-- This adds extra space -->
-3. Go to the suggested page options and choose `Table`.
-
-<img width="657" alt="Screenshot 2024-10-18 at 15 37 42" src="https://github.com/user-attachments/assets/0386b1a1-6054-4338-9651-4b423771232e">
-<br><br>  <!-- This adds extra space -->
-Your page should now look like this:
-
-<img width="1265" alt="Screenshot 2024-10-18 at 15 43 35" src="https://github.com/user-attachments/assets/a49e9395-553d-4d54-bf1d-e1c4399bf645">
-<br><br>  <!-- This adds extra space -->
-4. Click where it says "Untitled" and give your page a name.
+    <img width="750" src="https://github.com/user-attachments/assets/26005e8c-46ce-4193-bc98-95b249f683bc">
+1. Click where it says "Untitled" and give your page a name.
 
 
 # The columns
@@ -53,34 +44,43 @@ The optional columns:
 ## The "Item" column
 1. Click the column header where it says "Name" and change the name to "Item".
 
-1. To add an item, simply click a row where it says `+ New page` and start typing. For example, you could add "Bananas", "Whipped cream", and "Ice cream".
+1. To add an item, simply click a row where it says `+ New page` and start typing. 
 
-Your page could look like this:
-((IMAGE))
+    For example, you could add "Bananas", "Whipped cream", and "Ice cream".
+((GIF))
 
 ## The "Type" column
-1. Now you're going to add a new column. Click on the column header with a `+` to open a drop-down menu. Choose `Select`.
+1. Now you're going to add a new column. Click on the column header with a `+` to open a drop-down menu.
 
+    <img width="750" src="https://github.com/user-attachments/assets/b0c6013e-8f97-4e8e-b5bb-531b89283de1">
+1. Choose `Select`.
+    
+    <img width="750" src="https://github.com/user-attachments/assets/0bce7ad0-0073-42a9-a084-eab4e51517ed">
 1. Change the name to "Type".
 
 1. Click on `Sort` and choose `Alphabetical` from the drop-down menu.
 
-1. Now click on `Add an option` to type in grocery type. Hit `Enter` when you're finished.
+    <img width="750" alt="Screenshot 2024-10-18 at 15 43 35" src="https://github.com/user-attachments/assets/c56c1474-312e-4997-8a60-36a420660294">
+1. Now click on `Add an option` and type in grocery types. For example, you could add "Produce", "Dairy", and "Frozen." Hit `Enter` when you're finished. 
 
-    For example, you could add "Produce", "Dairy", and "Frozen."
-1. Notion automatically assigns a color to each type. Just click on the type to get a drop-down menu where you can edit the colors. 
+    <img width="750" src="https://github.com/user-attachments/assets/aa64b78d-2ce6-4071-bb0c-1e77bf3d8b37">
+1. Notion automatically assigns a color to each option. Just click on an option to get a drop-down menu where you can edit the colors. 
 
-🔥 Hot tip: Choose colors that best align with the item. Produce = green. Dairy = light gray. Frozen = blue. And so on.
+    🔥 Hot tip: Choose colors that best align with the type. Produce = green. Dairy = light gray. Frozen = blue. And so on.
 
-5. Click on an empty cell in the "Type" column and pick the relevant type from the drop-down menu.
+1. Click on an empty cell in the "Type" column and pick the relevant type from the drop-down menu.
+
+    <img width="750" src="https://github.com/user-attachments/assets/3ce695d7-dd10-48b2-8559-9f01760b308e">
 
 ## The "Checkbox" column
 1. Time for a new column. Click on the `+` in the column header to open up the menu.
 
 1. Scroll down to choose `Checkbox`.
 
+    <img width="750" src="https://github.com/user-attachments/assets/0ef2e497-47e7-4a38-a955-b4afed75d37d">
 1. Delete the name "Checkbox", and leave `Property name` empty.
 
+    <img width="750" src="https://github.com/user-attachments/assets/f581bca4-98b6-4478-86cb-b8dcaf7219b7">
 To use this column, click on the square to add or remove the checkmark. If you already have the item, make sure it has a checkmark. If you need the item from the store, make sure it is empty.
 
 # Arranging your columns
@@ -88,7 +88,7 @@ Let's clean things up. We'll start by rearranging the order of the columns.
 
 Adjust the column width by clicking and holding on the line between the header cells of two columns, and dragging left or right to stretch or shrink the size of the column. Choose whatever width works for you.
 
-🔥 Hot tip: Make the checkbox row as thin as possible.
+    🔥 Hot tip: Make the checkbox row as thin as possible.
 
 ((GIF))
 
@@ -99,21 +99,30 @@ Click and hold on the header row of a column to move the whole column left or ri
 Sorting lets you choose how rows automatically look when you add or interact with an item.
 
 1. Click `⇅` at the top of your database.
-2. Click on the checkbox from the drop-down menu that appears.
-3. Leave the order as `Ascending`.
 
-    Now items with no checkmark will appear at the top of your database. This makes it easy to know which items you need to get.
-4. Click on `Add sort` and then choose `Type` from the drop-down menu. Leave the order as `Ascending`.
+    <img width="750" src="https://github.com/user-attachments/assets/250cbc57-3c73-4512-8d25-da5c2a317e1f">
+1. Click on the checkbox from the drop-down menu that appears.
 
-    Now items will sort by grocery type. Produce will line up by produce, frozen by frozen, etc.
+    <img width="750" src="
+https://github.com/user-attachments/assets/c314d86c-d039-4fd3-92fc-9e9b41fdbacb">
+1. Leave the order as `Ascending`.
 
-🤔 Why do this? Now when you're in the store, you can be a little more effective and systematic by getting all the items from one type while you're in the relevant store section.
-
-5. Finally, click on `Add sort` and choose `Item` from the drop-down menu. Again, leave the order as `Ascending`.
+    <img width="750" src="https://github.com/user-attachments/assets/74e1f6ee-3984-4a31-a2e5-514e3913ea4d">
     
-    Now items in each grocery type will be sorted alphabetically.
+    ✅ Now items with no checkmark will appear at the top of your database. This makes it easy to know which items you need to buy.
+1. Click on `Add sort` and then choose `Type` from the drop-down menu. Leave the order as `Ascending`.
+
+    <img width="750" src="https://github.com/user-attachments/assets/e55a9779-c982-4fff-bfbf-0bd9cb00d17f">
+    
+    ✅ Now items will sort by grocery type; produce by produce, frozen by frozen, etc. So you can get items from one type while you're in the relevant section of the store.
+
+1. Finally, click on `Add sort` and choose `Item` from the drop-down menu. Again, leave the order as `Ascending`. 
+    
+    ✅ Now items in each grocery type will be sorted alphabetically.
 
 Make sure the order of the sorts is checkbox, then "Type", then "Item".
+
+    <img width="750" src="https://github.com/user-attachments/assets/ae0658e4-d3b2-4004-aa21-728e605c4077">   
 
 # The optional columns and filters
 
