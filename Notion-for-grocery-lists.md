@@ -66,7 +66,7 @@ The optional columns:
     <img width="750" src="https://github.com/user-attachments/assets/aa64b78d-2ce6-4071-bb0c-1e77bf3d8b37">
 1. Notion automatically assigns a color to each option. Just click on an option to get a drop-down menu where you can edit the colors. 
 
-    > 🔥 Hot tip: Choose colors that best align with the type. Produce = green. Dairy = light gray. Frozen = blue. And so on.
+    🔥 Hot tip: Choose colors that best align with the type. Produce = green. Dairy = light gray. Frozen = blue. And so on.
 
 1. Click on an empty cell in the "Type" column and pick the relevant type from the drop-down menu.
 
@@ -88,7 +88,7 @@ Let's clean things up. We'll start by rearranging the order of the columns.
 
 Adjust the column width by clicking and holding on the line between the header cells of two columns, and dragging left or right to stretch or shrink the size of the column. Choose whatever width works for you.
 
-    🔥 Hot tip: Make the checkbox row as thin as possible.
+🔥 Hot tip: Make the checkbox row as thin as possible.
 
 ((GIF))
 
@@ -103,8 +103,7 @@ Sorting lets you choose how rows automatically look when you add or interact wit
     <img width="750" src="https://github.com/user-attachments/assets/250cbc57-3c73-4512-8d25-da5c2a317e1f">
 1. Click on the checkbox from the drop-down menu that appears.
 
-    <img width="750" src="
-https://github.com/user-attachments/assets/c314d86c-d039-4fd3-92fc-9e9b41fdbacb">
+    <img width="750" src="https://github.com/user-attachments/assets/c314d86c-d039-4fd3-92fc-9e9b41fdbacb">
 1. Leave the order as `Ascending`.
 
     <img width="750" src="https://github.com/user-attachments/assets/74e1f6ee-3984-4a31-a2e5-514e3913ea4d">
@@ -122,7 +121,7 @@ https://github.com/user-attachments/assets/c314d86c-d039-4fd3-92fc-9e9b41fdbacb"
 
 Make sure the order of the sorts is checkbox, then "Type", then "Item".
 
-    <img width="750" src="https://github.com/user-attachments/assets/ae0658e4-d3b2-4004-aa21-728e605c4077">   
+<img width="750" src="https://github.com/user-attachments/assets/ae0658e4-d3b2-4004-aa21-728e605c4077">   
 
 # The optional columns and filters
 
@@ -130,15 +129,18 @@ Make sure the order of the sorts is checkbox, then "Type", then "Item".
 If you go to different grocery stores for different items, create this column.
 
 1. Add a new column and choose `Multi-select` from the drop-down menu.
+
+    <img width="750" src="https://github.com/user-attachments/assets/117f872d-ec54-4a4f-bf0e-c456749393e2">
 1. Type in the column name: "Where to buy".
-1. Click on `Add an option` and start typing to add a grocery store you regularly go to. Hit `Enter` when finished.
-1. Add any other stores.
+1. Click on `Add an option` and start typing to add grocery stores you regularly go to. Hit `Enter` when finished.
+ 
+    <img width="750" src="https://github.com/user-attachments/assets/cb20a248-919c-4d37-968a-caf73cc046a1">
+    
+    Again, Notion automatically assigns a color. And again, you can change it by clicking on the name. I chose a color associated with the store branding.
 
-Again, Notion automatically assigns a color. And again, you can change it by clicking on the name. I chose a color associated with the store branding.
-5. Now go through each row, clicking on the cell in this column to add which stores you'd buy this item from. You can choose multiple stores if you could get it at a few different places.
-
-<img width="312" alt="Screenshot 2024-10-21 at 17 27 42" src="https://github.com/user-attachments/assets/e6f247bf-476e-4b7e-b81b-7c7223387454">
-<br><br>  <!-- This adds extra space -->
+1. Now go through each row, clicking on the cell in this column to add which stores you'd buy this item from. You can choose multiple stores if that's relevant.
+    
+    <img width="750" src="https://github.com/user-attachments/assets/c7f25a0b-848c-4b11-80b6-069dca7b6d60">
 
 ## The "Usual price" column
 If you want to have quick access to how much you usually pay for an item, do this step.
@@ -152,9 +154,6 @@ Any number you type in will automatically change to your chosen currency with it
 
 For example if you chose US Dollar: If you type in "20" and hit `Enter`, the number will change to "$20.00".
 
-<img width="289" alt="Screenshot 2024-10-21 at 17 32 34" src="https://github.com/user-attachments/assets/08262ce2-a69a-4f5e-89ca-98e058776574">
-<img width="288" alt="Screenshot 2024-10-21 at 17 32 51" src="https://github.com/user-attachments/assets/2617fa29-a05f-4cfb-9c7b-e8fd07b83d35">
-<br><br>  <!-- This adds extra space -->
 If you're diligent and excited about filling out this column, feel free to add all of these. For me, I just add when I'm at the store or feeling particularly hyped about organization.
 
 ## The "Price difference" and "% difference" columns
