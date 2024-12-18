@@ -90,10 +90,11 @@ Adjust the column width by clicking and holding on the line between the header c
 
 🔥 Hot tip: Make the checkbox row as thin as possible.
 
-((GIF))
+<img width="750" src="https://github.com/user-attachments/assets/35b25eac-9626-4e15-8dd5-32336c71ff5c">
 
 Click and hold on the header row of a column to move the whole column left or right. Drag the checkbox column to the left of "Item", and then "Type" in between those two.
-((GIF))
+
+<img width="750" src="https://github.com/user-attachments/assets/4452efbd-febe-40d6-ab78-cedad71f5b21">
 
 # Setting up an auto sort
 Sorting lets you choose how rows automatically look when you add or interact with an item.
@@ -122,8 +123,6 @@ Sorting lets you choose how rows automatically look when you add or interact wit
 
 Make sure the order of the sorts is checkbox, then "Type", then "Item".
 
-<img width="750" src="https://github.com/user-attachments/assets/ae0658e4-d3b2-4004-aa21-728e605c4077">   
-
 # The optional columns and filters
 
 ## The "Where to buy" column
@@ -141,7 +140,7 @@ If you go to different grocery stores for different items, create this column.
 
 1. Now go through each row, clicking on the cell in this column to add the stores you'd buy this item from. You can choose multiple stores if that's relevant.
     
-    <img width="750" src="https://github.com/user-attachments/assets/fd17a71e-90d1-44dd-8df5-4bb725a091ee">
+    <img width="750" src="https://github.com/user-attachments/assets/aba2f90e-af83-497e-a5af-59720aa072cf">
 
 ## The "Usual price" column
 If you want to have quick access to how much you usually pay for an item, do this step.
@@ -159,7 +158,7 @@ If you want to have quick access to how much you usually pay for an item, do thi
 
     ✅ Any number you type in will automatically change to your chosen currency with its symbol and two decimal places.
 
-    For example if you chose US Dollar: If you type in "20" and hit `Enter`, the number will change to "$20.00".
+    <img width="750" src="https://github.com/user-attachments/assets/c94f8924-0db3-4199-bb90-fa31ddd5267f">
 
 If you're diligent and excited about filling out this column, feel free to add all of these. For me, I just add when I'm at the store or feeling particularly hyped about organization.
 
