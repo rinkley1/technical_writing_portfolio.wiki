@@ -10,7 +10,7 @@ You're going to make a grocery list with three key features:
 
 Here is an example of what you'll be making:
 
-<img width="750" src="https://github.com/user-attachments/assets/70b465cc-6168-4d18-b4a6-df440ed5e0b0">
+<img width="750" src="https://github.com/user-attachments/assets/58138006-20c7-4f7e-8314-2c17115cb400">
 <br><br>
 Notion can be a bit overwhelming, so this write-up will hopefully make it only whelming. You're going to use the Database feature to create an easy-to-follow, easy-to-update grocery list.
 
@@ -109,6 +109,7 @@ Sorting lets you choose how rows automatically look when you add or interact wit
     <img width="750" src="https://github.com/user-attachments/assets/74e1f6ee-3984-4a31-a2e5-514e3913ea4d">
     
     ✅ Now items with no checkmark will appear at the top of your database. This makes it easy to know which items you need to buy.
+
 1. Click on `Add sort` and then choose `Type` from the drop-down menu. Leave the order as `Ascending`.
 
     <img width="750" src="https://github.com/user-attachments/assets/e55a9779-c982-4fff-bfbf-0bd9cb00d17f">
@@ -130,70 +131,103 @@ If you go to different grocery stores for different items, create this column.
 
 1. Add a new column and choose `Multi-select` from the drop-down menu.
 
-    <img width="750" src="https://github.com/user-attachments/assets/117f872d-ec54-4a4f-bf0e-c456749393e2">
+    <img width="750" src="https://github.com/user-attachments/assets/b59acaa8-10d8-4282-828f-d147cd471bcd">
 1. Type in the column name: "Where to buy".
 1. Click on `Add an option` and start typing to add grocery stores you regularly go to. Hit `Enter` when finished.
  
-    <img width="750" src="https://github.com/user-attachments/assets/cb20a248-919c-4d37-968a-caf73cc046a1">
+    <img width="750" src="https://github.com/user-attachments/assets/b2efb0e5-e132-4068-84c3-dd227dc47771">
     
-    Again, Notion automatically assigns a color. And again, you can change it by clicking on the name. I chose a color associated with the store branding.
+    Again, Notion automatically assigns a color; and again, you can change it by clicking on the name. I chose a color associated with the store branding.
 
-1. Now go through each row, clicking on the cell in this column to add which stores you'd buy this item from. You can choose multiple stores if that's relevant.
+1. Now go through each row, clicking on the cell in this column to add the stores you'd buy this item from. You can choose multiple stores if that's relevant.
     
-    <img width="750" src="https://github.com/user-attachments/assets/c7f25a0b-848c-4b11-80b6-069dca7b6d60">
+    <img width="750" src="https://github.com/user-attachments/assets/fd17a71e-90d1-44dd-8df5-4bb725a091ee">
 
 ## The "Usual price" column
 If you want to have quick access to how much you usually pay for an item, do this step.
 
 1. Add a new column and choose `Number` from the drop-down menu.
+
+    <img width="750" src="https://github.com/user-attachments/assets/f515b81c-c470-4a0d-b82f-4fe8f88b7fae">
+
 1. Type in the column name: "Usual price".
 1. Click on Number format and choose your local currency.
+
+    <img width="750" src="https://github.com/user-attachments/assets/75368fab-78bb-43a9-8472-47db92c6a211">
+
 1. To edit an item's usual price, click on the row in the column, type in the number, and hit `Enter`.
 
-Any number you type in will automatically change to your chosen currency with its symbol and two decimal places.
+    ✅ Any number you type in will automatically change to your chosen currency with its symbol and two decimal places.
 
-For example if you chose US Dollar: If you type in "20" and hit `Enter`, the number will change to "$20.00".
+    For example if you chose US Dollar: If you type in "20" and hit `Enter`, the number will change to "$20.00".
 
 If you're diligent and excited about filling out this column, feel free to add all of these. For me, I just add when I'm at the store or feeling particularly hyped about organization.
 
 ## The "Price difference" and "% difference" columns
-Note, the instructions here work if you have two stores that you shop at, and one generally is more expensive. If you want to quickly see the price difference the stores, this is the step for you. You can obviously adjust based on your needs.
+Note, the instructions here work if you have two stores that you shop at, and one generally is more expensive. If you want to quickly see the price difference the stores, this is the step for you. You can obviously adjust based on your needs. For example if one store sells bananas for $1.59 and the other for $1.70, you would type in ".11".
 
 1. Add a new column and choose `Number` from the drop-down menu.
 1. Type in the column name: "Price difference".
 1. Click on `Number format` and choose your local currency.
 1. Now add how much more expensive the one store is over the other.
 
-For example if one store sells bananas for $1.59 and the other for $1.70, you would type in ".11".
+Now for the second column.
 
-1. Now add another column. This time, choose `Formula` from the drop-down menu.
+1. Add another column. This time, choose `Formula` from the drop-down menu.
+
+    <img width="750" src="https://github.com/user-attachments/assets/4f8b2e88-0656-429d-99f1-f22045993ea0">
+
 1. Name this column "% difference".
 1. Click on `Edit formula`.
-1. Where it says `Your formula`, paste in this formula:
-`round(divide(prop("Price difference"),prop("Usual price"))*10000)/10000`
-5. Click `Save`.
-6. Click on "Number format" and choose `Percent`.
 
-Read up on how this formula works
+    <img width="750" src="https://github.com/user-attachments/assets/9515dc4e-8956-49f8-a8f2-1b605ed61b6d">
+
+1. Where it says `Notion formula`, paste in this formula:
+`round(divide(prop("Price difference"),prop("Usual price"))*10000)/10000`
+
+    <img width="750" src="https://github.com/user-attachments/assets/9167eb9d-67f2-495a-b900-a363e4822557">
+
+5. Click `Save`.
+6. Click on `Number format` and choose `Percent`.
+
+    <img width="750" src="https://github.com/user-attachments/assets/79f4155a-cbcf-467f-9be3-14ff0222a505">
+
+[Read up on how this formula works](https://github.com/rinkley1/technical_writing_portfolio/wiki/Notion-for-grocery-lists/_edit#appendix-breaking-down-the-formula)
 
 ## Tables filtered by store
 If you want a way to see only what you need from a certain store, follows these steps.
 
 1. Click on `Table` along the top of your database and select `Rename`. This list will be your master list of all your groceries.
+
+    <img width="750" src="https://github.com/user-attachments/assets/9b886efe-b124-4692-b5e7-88e1f8748159">
+
 1. Give it a name, like "All groceries".
 1. Click the `+` next to `Table` along the top of your database.
+
+    <img width="750" src="https://github.com/user-attachments/assets/13548567-cb6e-4e0f-b135-77481084f72a">
+
 1. From the drop-down menu, choose `Table`.
 
-This creates a duplicate copy of your table, and what you do to one effects the other. Sorts and filters do not effect other tables.
+    <img width="750" src="https://github.com/user-attachments/assets/38a61ad6-c3c0-445b-af7d-05ae3737df00">
 
-5. Give this table the name of one of your grocery stores, like "Target".
-6. Create the same sort that you made for your main list.
+    This creates a duplicate copy of your table, and what you do to one effects the other. Sorts and filters do not effect other tables.
 
-Now we are going to add a filter.
-7. Click the filter icon at the top of your database.
-8. Choose `Where to buy` from the drop-down menu.
-9. From the new drop-down menu, choose the store that matches what you named the current table.
-10. Do steps 3-9 for every store.
+1. Give this table the name of one of your grocery stores, like "Target".
+1. Create the same sort that you made [for your main list](https://github.com/rinkley1/technical_writing_portfolio/wiki/Notion-for-grocery-lists/_edit#setting-up-an-auto-sort).
+
+1. Click the filter icon at the top of your database.
+
+    <img width="750" src="https://github.com/user-attachments/assets/3d7dcdaf-66ff-4b65-a6e8-4cce379e704d">
+
+1. Choose `Where to buy` from the drop-down menu.
+
+    <img width="750" src="https://github.com/user-attachments/assets/b40e056d-24db-4d37-b357-565d05bf4848">
+
+1. From the new drop-down menu, choose the store that matches what you named the current table.
+
+    <img width="750" src="https://github.com/user-attachments/assets/93eae6d4-cd40-4ab8-99d0-65fc961f5f3e">
+
+1. Do steps 3-9 for every store.
 
 # A final few thoughts from the author
 There's a few features I would like to see added. Like a way to source current prices from the stores and the option to increase the size of the checkbox on mobile. Maybe this already exists, but it would be cool if when you check a box, Notion adds the prices to a separate table. That table becomes a budgeting tool.
