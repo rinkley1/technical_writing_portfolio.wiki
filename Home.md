@@ -2,7 +2,7 @@ Hi, I'm Ryan Inkley — though some people like to call me Rinkley.
 
 Welcome to my technical writing portfolio.
 
-I'm always adding new content to keep it fresh, so you might spot something new each time you visit. Here, you'll find documentation for tools I use and rulebooks for card games I've developed.
+I'm always adding new content to keep it fresh, so you might spot something new each time you visit. Here, you'll find documentation for tools I use and the rulebook for a card game I've developed.
 
 If you're interested in checking out my copywriting and creative writing projects, you can check those out [here](https://cargocollective.com/ryaninkley).
 
