@@ -1,10 +1,10 @@
-Hi I'm Ryan Inkley. But some people call me Rinkley.
+Hi, I'm Ryan Inkley — though some people like to call me Rinkley.
 
 Welcome to my technical writing portfolio.
 
-I'm constantly updating it so maybe you'll see something new. 
-You'll find writing for tools I use and rulebooks for card games I've developed.
-Head over [here](https://cargocollective.com/ryaninkley) if you want to see my copy and creative writing portfolio.
+I'm always adding new content to keep it fresh, so you might spot something new each time you visit. Here, you'll find documentation for tools I use and rulebooks for card games I've developed.
+
+If you're interested in checking out my copywriting and creative writing projects, you can check those out [here](https://cargocollective.com/ryaninkley).
 
 # Table of contents
 1. [Notion for grocery lists](https://github.com/rinkley1/technical_writing_portfolio/wiki/Notion-for-grocery-lists)
@@ -14,6 +14,6 @@ Head over [here](https://cargocollective.com/ryaninkley) if you want to see my c
 
 If you dig around you might stumble on some of my other coding projects in Python.
 
-Thanks for stopping by. Hope you have a lovely day.
+Thanks for stopping by, I hope you have a lovely day.
 
 -Ryan
