@@ -1,4 +1,4 @@
-> That's right, I'm also a game designer. Here is the rulebook to my first game. If you're a visual person, check out the designed rulebook and cards at the bottom of this page.
+> That's right, I'm also a game designer. Here is the rulebook to my first game. If you're a visual person, check out the designed rulebook and cards [at the bottom of the page](https://github.com/rinkley1/technical_writing_portfolio/wiki/How-to-play-Holy-Taco%2C-a-card-game-for-taco-addicts./_edit#the-tacommandments-designed).
 
 # The Tacommandments
 Players: 2-6  
