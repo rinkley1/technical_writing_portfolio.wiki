@@ -6,8 +6,8 @@ Content: 97 cards
 (Do not eat the cards.)
 
 ## How it works
-The game is divided into 5 rounds. Each round, 3 customers line up for tacos. Everyone plays a taco face down. 
-Then everyone simultaneously chooses a customer to serve. 
+The game is divided into 5 rounds. Each round, 3 customers line up for tacos. Everyone plays a taco face down.  
+Then everyone simultaneously chooses a customer to serve.  
 The players who play the best tacos win the customer they served. The player with the most customer points at the end of the game wins.
 
 ## Setup
