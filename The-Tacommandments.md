@@ -28,10 +28,7 @@ The players who play the best tacos win the customer they served. The player wit
 
 ## 3 TYPES OF CARDS
 #### 1. CUSTOMERS
-* The cards you collect to win the game. Each has a Customer Point value: **CP**. Some customers have effects or a condition that affects how they are won. There are 3 types of customers: 
-![Copy Icon - Blue](https://github.com/user-attachments/assets/fc19c299-c3d3-44c0-9b26-9f3f693725dc)
-![Copy Icon - Red](https://github.com/user-attachments/assets/f62b411a-e807-4e88-9b77-6294ddfaf4fb)
-![Copy Icon - Yellow](https://github.com/user-attachments/assets/9aff4122-67ae-42bb-b1f1-e3fc0cb5540d)
+* The cards you collect to win the game. Each has a Customer Point value: **CP**. Some customers have effects or a condition that affects how they are won. There are 3 types of customers: <img src="https://github.com/user-attachments/assets/4fb871f0-fa40-4488-a2f0-bed7070971fa" alt="Icons" width="75">
 
 #### 2. TACOS
 * The cards you use to win customers. Each has a **flavor value**. They are discarded after you play them. Most tacos fit a customer type, others don’t.
@@ -46,7 +43,7 @@ TURN 1
 Each player plays a taco face down. This is the taco you will serve to one of the customers in line. But keep in mind...
 
 TYPE BONUS
-You get +1 flavor on your taco if it matches the type of the customer you serve. For example, if you serve a 3 flavor taco to a customer, you get +1 flavor. So now it’s worth 4 flavor. Blessed!
+You get +1 flavor on your taco if it matches the type of the customer you serve. For example, if you serve a 3 flavor <img src="https://github.com/user-attachments/assets/16926c24-2941-4bec-9fc8-77757963c0a3" alt="Icon" width="30"> taco to a <img src="https://github.com/user-attachments/assets/16926c24-2941-4bec-9fc8-77757963c0a3" alt="Icon" width="30"> customer, you get +1 flavor. So now it’s worth 4 flavor. Blessed!
 
 TURN 2
 One at a time, players can play an action card.
@@ -67,7 +64,7 @@ Player 1 win the first customer. Player 3 has the taco with the most flavor betw
 AND THAT MEANS
 The third customer doesn’t get to eat a taco. Too bad for them.
 
-For more on scoring tacos, see “Taco scoring”
+For more on scoring tacos, see [Taco Scoring](https://github.com/rinkley1/technical_writing_portfolio/wiki/The-Tacommandments/_edit#taco-scoring)
 
 CUSTOMER EFFECTS
 * Some customers have a condition that affects how they are won.
@@ -108,10 +105,10 @@ The flavor value of a taco might change depending on type bonus and action cards
 FOR EXAMPLE
 Players 1 and 2 serve the same customer. 
 
-Player 1 played a      taco with 4 flavor.
-Player 2 played a      taco with 4 flavor.
+Player 1 played a <img src="https://github.com/user-attachments/assets/8f72f259-7f10-4c11-bd34-970091c29c48" alt="Icon" width="21"> taco with 4 flavor.
+Player 2 played a <img src="https://github.com/user-attachments/assets/16926c24-2941-4bec-9fc8-77757963c0a3" alt="Icon" width="30"> taco with 4 flavor.
 
-The customer’s type:
+The customer’s type: <img src="https://github.com/user-attachments/assets/8f72f259-7f10-4c11-bd34-970091c29c48" alt="Icon" width="21">
 
 Since player 1’s taco matches the customer type, it now has 5 flavor. Player 1 wins the customer.
 
@@ -142,12 +139,12 @@ GAS LEAK FAQ
 Yes, you have to put one of your customers in the mix. And yes, they might blow up.
 
 LINDA FAQ
-If you have **Linda** and 4 other     customers, **Linda’s** CP doubles three times. So her CP would be 8 (1x2x2x2).
+If you have **Linda** and 4 other <img src="https://github.com/user-attachments/assets/49b0d9cf-5c9a-45c2-93d3-c9a6d192777c" alt="Icon" width="21"> customers, **Linda’s** CP doubles three times. So her CP would be 8 (1x2x2x2).
 
 HER FAQ
 Here’s an example round:
-Player 1 serves a     taco to a     customer with 4 flavor.
-Player 2 serves a     taco to a     customer with 4 flavor.
+Player 1 serves a <img src="https://github.com/user-attachments/assets/8f72f259-7f10-4c11-bd34-970091c29c48" alt="Icon" width="21"> taco to a <img src="https://github.com/user-attachments/assets/8f72f259-7f10-4c11-bd34-970091c29c48" alt="Icon" width="21"> customer with 4 flavor.
+Player 2 serves a <img src="https://github.com/user-attachments/assets/16926c24-2941-4bec-9fc8-77757963c0a3" alt="Icon" width="30"> taco to a <img src="https://github.com/user-attachments/assets/49b0d9cf-5c9a-45c2-93d3-c9a6d192777c" alt="Icon" width="21"> customer with 4 flavor.
 **Her** joins player 1’s following because type bonus makes it 5 flavor.
 
 LA CUCARACHA FAQ
@@ -160,8 +157,9 @@ Setup and play is the same except you deal 8 tacos and 2 action cards to every p
 
 If you’re playing with 6 people, shuffle the last 2 tacos with the 10 action cards and deal 2 of these cards to each player. At least one player will have extra tacos to choose from. A player can only play one action card per round.
 
+# THE TACOMMANDMENTS, DESIGNED
+<img width="880" alt="Rulebook_Back" src="https://github.com/user-attachments/assets/e573e04f-a390-4ebb-8b1c-3b06765f4bb8" />
+<img width="880" alt="Rulebook_Front" src="https://github.com/user-attachments/assets/501494d9-2d86-442d-9978-1f6acdc2b58e" />
 
-![Rulebook_Front](https://github.com/user-attachments/assets/1e904d32-ce7a-484d-a079-9d5690f8a54e)
-![Rulebook_Back](https://github.com/user-attachments/assets/377a7ae5-2239-4285-86c5-724618aaa252)
 
 ![Card](https://github.com/user-attachments/assets/fd664bac-b883-49ea-8ef6-3d8fa4456355)
