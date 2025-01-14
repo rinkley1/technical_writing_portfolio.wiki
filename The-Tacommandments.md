@@ -3,17 +3,17 @@ That's right, I'm also a game designer. Here is the rulebook to my first game. I
 
 Introducing **_Holy Taco_**: a card game for taco addicts.
 
-# THE TACOMMANDMENTS
+# The Tacommandments
 PLAYERS: 2-6
 CONTENT: 97 cards
 (Do not eat the cards.)
 
-## HOW IT WORKS
+## How it works
 The game is divided into 5 rounds. Each round, 3 customers line up for tacos. Everyone plays a taco face down. 
 Then everyone simultaneously chooses a customer to serve. 
 The players who play the best tacos win the customer they served. The player with the most customer points at the end of the game wins.
 
-## SETUP
+## Setup
 1. Shuffle the action cards and deal 1 face down to each player. Set the rest aside.
 
 1. Shuffle the taco cards and deal 5 face down to each player. Set the rest aside.
@@ -26,63 +26,60 @@ The players who play the best tacos win the customer they served. The player wit
 
 1. Who ate tacos recently? They get to go first. Because they like tacos the most.
 
-## 3 TYPES OF CARDS
-#### 1. CUSTOMERS
+## 3 Types of Cards
+#### 1. Customers
 * The cards you collect to win the game. Each has a Customer Point value: **CP**. Some customers have effects or a condition that affects how they are won. There are 3 types of customers: <img src="https://github.com/user-attachments/assets/4fb871f0-fa40-4488-a2f0-bed7070971fa" alt="Icons" width="75">
 
-#### 2. TACOS
+#### 2. Tacos
 * The cards you use to win customers. Each has a **flavor value**. They are discarded after you play them. Most tacos fit a customer type, others don’t.
 
-#### 3. ACTION CARDS
+#### 3. Action Cards
 * Spicy abilities to use during the game.
 
-## ROUNDS & TURNS
+## Rounds & Turns
 Every round, the player going first places the top 3 cards from the customer deck face up in a row. This is the **customer line**. Play goes clockwise around the table.
 
-TURN 1
+Turn 1  
 Each player plays a taco face down. This is the taco you will serve to one of the customers in line. But keep in mind...
 
-TYPE BONUS
-You get +1 flavor on your taco if it matches the type of the customer you serve. For example, if you serve a 3 flavor <img src="https://github.com/user-attachments/assets/16926c24-2941-4bec-9fc8-77757963c0a3" alt="Icon" width="30"> taco to a <img src="https://github.com/user-attachments/assets/16926c24-2941-4bec-9fc8-77757963c0a3" alt="Icon" width="30"> customer, you get +1 flavor. So now it’s worth 4 flavor. Blessed!
+> Type Bonus 
+> You get +1 flavor on your taco if it matches the type of the customer you serve. For example, if you serve a 3 flavor <img src="https://github.com/user-attachments/assets/16926c24-2941-4bec-9fc8-77757963c0a3" alt="Icon" width="30"> taco to a <img src="https://github.com/user-attachments/assets/16926c24-2941-4bec-9fc8-77757963c0a3" alt="Icon" width="30"> customer, you get +1 flavor. So now it’s worth 4 flavor. Blessed!
 
-TURN 2
+Turn 2  
 One at a time, players can play an action card.
 
-CHOOSE A CUSTOMER TO SERVE
+Choose a Customer to Serve
 On the count of uno, dos, tres, players simultaneously point to the customer they want to serve. Fair warning: some players might serve the same customer.
 
-REVEAL THE TACOS
+Reveal the Tacos 
 Players flip over the taco card they played. Customers gratefully eat each taco they are served, unless otherwise stated on their card. 
 
-Customers join the following of the player who serves them the taco with the most flavor. This is where **type bonus** comes in!
+Customers join theollowing of the player who serves them the taco with the most flavor. This is where **type bonus** comes in!
 
-FOR EXAMPLE
-Player 1 serves the first customer. Players 2, 3, and 4 serve the second. Nobody serves the third.
+> For Example 
+> Player 1 serves the first customer. Players 2, 3, and 4 serve the second. Nobody serves the third.
+> Player win the first customer. Player 3 has the taco with the most flavor between players 2, 3, and 4. So player 3 wins the second customer.  
+> And that means... The third customer doesn’t get to eat a taco! Too bad for them.
 
-Player 1 win the first customer. Player 3 has the taco with the most flavor between players 2, 3, and 4. So player 3 wins the second customer.
+For more on scoring tacos, see [Taco Scoring](https://github.com/rinkley1/technical_writing_portfolio/wiki/ThTacommandments/_edit#taco-scoring)
 
-AND THAT MEANS
-The third customer doesn’t get to eat a taco. Too bad for them.
-
-For more on scoring tacos, see [Taco Scoring](https://github.com/rinkley1/technical_writing_portfolio/wiki/The-Tacommandments/_edit#taco-scoring)
-
-CUSTOMER EFFECTS
+Customer Effects 
 * Some customers have a condition that affects how they are won.
 * Some customers have effects to the CP of themselves or others.
 * Some customers let you take cards or customers from another player. Activate these effects in the order players played that round. **You cannot take a customer won in the same round.**
 
-DISCARD
+Discard 
 Played tacos and unserved customers are moved to separate discard piles.
 
 **THE ROUND IS OVER.**
 
-THE NEXT ROUND
+The Next Round
 Play is the same except the player who went second on the previous round now goes first.
 
-IT’S TIME TO WIN
+It's Time to Win
 After 5 rounds, the game is over. Hand out the award. The player with the most CP is the winner. You have reached a higher state of taconsciousness. ¡Felicidades!
 
-## CP TIEBREAKER
+## CP Tiebreaker
 What if there’s a tie at the end of the game? Settle ties in this order:
 1. The player with the most customers.
 
@@ -90,7 +87,7 @@ What if there’s a tie at the end of the game? Settle ties in this order:
 
 1. A taco battle to the death. (If you don’t know what this is, you better hope it never comes to this.)
 
-## FLAVOR TIEBREAKER
+## Flavor Tiebreaker
 What if there’s a tie when serving customers? Settle ties in this order:
 1. The player who served the taco with the most flavor that matches customer type.
 
@@ -98,68 +95,63 @@ What if there’s a tie when serving customers? Settle ties in this order:
 
 1. The player who went earliest this round.
 
-## TACO SCORING
-
+## Taco Scoring
 The flavor value of a taco might change depending on type bonus and action cards.
 
-FOR EXAMPLE
-Players 1 and 2 serve the same customer. 
-
-Player 1 played a <img src="https://github.com/user-attachments/assets/8f72f259-7f10-4c11-bd34-970091c29c48" alt="Icon" width="21"> taco with 4 flavor.
-Player 2 played a <img src="https://github.com/user-attachments/assets/16926c24-2941-4bec-9fc8-77757963c0a3" alt="Icon" width="30"> taco with 4 flavor.
-
-The customer’s type: <img src="https://github.com/user-attachments/assets/8f72f259-7f10-4c11-bd34-970091c29c48" alt="Icon" width="21">
-
-Since player 1’s taco matches the customer type, it now has 5 flavor. Player 1 wins the customer.
+> For Example  
+> Players 1 and 2 serve the same customer.  
+> Player 1 played a <img src="https://github.com/user-attachments/assets/8f72f259-7f10-4c11-bd34-970091c29c48" alt="Icon" width="21"> taco with 4 flavor.  
+> Player 2 played a <img src="https://github.com/user-attachments/assets/16926c24-2941-4bec-9fc8-77757963c0a3" alt="Icon" width="30"> taco with 4 flavor.    
+> The customer’s type: <img src="https://github.com/user-attachments/assets/8f72f259-7f10-4c11-bd34-970091c29c48" alt="on" width="21">  
+> Since player 1’s taco matches the customer type, it now has 5 flavor. Player 1 wins the customer.
 
 Tacos can be worth less than 1 flavor. But let’s be honest, any taco is better than no tacos.
 
-## HELPFUL STUFF
-REMOVED / DISCARDED
-Certain effects remove cards from the game. These are not put in discard piles and cannot return to the game.
+## Helpful Stuff
+Removed / Discarded  
+Certain effects remove cards fromhe game. These are not put in discard piles and cannot return to the game.
 
-POSITIVE / NEGATIVE
-Certain effects change the CP of a customer to positive or negative. For example, if a customer with a CP of 5 turns negative, their CP becomes -5. When a positive or negative effect occurs, turn the customer card upside down to indicate its CP has changed.
+Positive / Negative  
+Certain effects change the CP of a stomer to positive or negative. For example, if a customer with a CP of 5 turns negative, their CP becomes -5. When a positive or negative effect occurs, turn the customer card upside down to dicate its CP has changed.
 
-CUSTOMER / LA CUCARACHA
+Customer / La Cucaracha 
 **La Cucaracha** is not a customer. So if a card says it affects a “customer,” then it does not affect **La Cucaracha**.
 
-SLAP HAPPY
+Slap Happy  
 If someone slaps a customer and it’s not **La Cucaracha**, that’s very rude. They should probably discard a customer from their following. Or get slapped themselves.
 
-MAKING THE CUSTOMER LINE
+Making the Customer Line  
 Turn the cards over in a way that doesn’t let you see **La Cucaracha** before anyone else.
 
-## CARD FAQs
-CARD FAQs
-PIÑATA COSTUME FAQ
+## Card FAQs
+Piñata Costume FAQ  
 The player who serves the face-down card the highest flavor taco wins it. Even if it has a special win condition (like **La Cucaracha**).
 
-GAS LEAK FAQ
+Gas Leak FAQ  
 Yes, you have to put one of your customers in the mix. And yes, they might blow up.
 
-LINDA FAQ
+Linda FAQ  
 If you have **Linda** and 4 other <img src="https://github.com/user-attachments/assets/49b0d9cf-5c9a-45c2-93d3-c9a6d192777c" alt="Icon" width="21"> customers, **Linda’s** CP doubles three times. So her CP would be 8 (1x2x2x2).
 
-HER FAQ
+Her FAQ  
 Here’s an example round:
 Player 1 serves a <img src="https://github.com/user-attachments/assets/8f72f259-7f10-4c11-bd34-970091c29c48" alt="Icon" width="21"> taco to a <img src="https://github.com/user-attachments/assets/8f72f259-7f10-4c11-bd34-970091c29c48" alt="Icon" width="21"> customer with 4 flavor.
 Player 2 serves a <img src="https://github.com/user-attachments/assets/16926c24-2941-4bec-9fc8-77757963c0a3" alt="Icon" width="30"> taco to a <img src="https://github.com/user-attachments/assets/49b0d9cf-5c9a-45c2-93d3-c9a6d192777c" alt="Icon" width="21"> customer with 4 flavor.
 **Her** joins player 1’s following because type bonus makes it 5 flavor.
 
-LA CUCARACHA FAQ
+La Cucaracha FAQ  
 After all the slapping, don’t replace it in line with a new card.
 
-## FULL-LENGTH GAME
+## Full-length Game
 If you want to spice things up, you can play 8 rounds instead of 5.
 
 Setup and play is the same except you deal 8 tacos and 2 action cards to every player.
 
 If you’re playing with 6 people, shuffle the last 2 tacos with the 10 action cards and deal 2 of these cards to each player. At least one player will have extra tacos to choose from. A player can only play one action card per round.
 
-# THE TACOMMANDMENTS, DESIGNED
+# The Tacommandments, Designed
 <img width="880" alt="Rulebook_Back" src="https://github.com/user-attachments/assets/e573e04f-a390-4ebb-8b1c-3b06765f4bb8" />
 <img width="880" alt="Rulebook_Front" src="https://github.com/user-attachments/assets/501494d9-2d86-442d-9978-1f6acdc2b58e" />
 
-
-![Card](https://github.com/user-attachments/assets/fd664bac-b883-49ea-8ef6-3d8fa4456355)
+# The cards
+<img width="880" alt="Cards" src="https://github.com/user-attachments/assets/fd664bac-b883-49ea-8ef6-3d8fa4456355" />
