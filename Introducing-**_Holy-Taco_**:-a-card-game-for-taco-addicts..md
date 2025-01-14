@@ -1,11 +1,8 @@
-# What am I looking at?
-That's right, I'm also a game designer. Here is the rulebook to my first game. If you're a visual person, check out the designed rulebook and cards at the bottom of this page.
-
-Introducing **_Holy Taco_**: a card game for taco addicts.
+> That's right, I'm also a game designer. Here is the rulebook to my first game. If you're a visual person, check out the designed rulebook and cards at the bottom of this page.
 
 # The Tacommandments
-PLAYERS: 2-6
-CONTENT: 97 cards
+Players: 2-6  
+Content: 97 cards  
 (Do not eat the cards.)
 
 ## How it works
