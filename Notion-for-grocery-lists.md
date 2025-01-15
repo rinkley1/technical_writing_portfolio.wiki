@@ -196,7 +196,7 @@ Now for the second column.
 ## Tables filtered by store
 If you want a way to see only what you need from a certain store, follows these steps.
 
-1. Click on `Table` along the top of your database and select `Rename`. This list will be your master list of all your groceries.
+1. Click on `Table` along the top of your database and choose `Rename`. This list will be your master list of all your groceries.
 
     <img width="750" src="https://github.com/user-attachments/assets/9b886efe-b124-4692-b5e7-88e1f8748159">
 
