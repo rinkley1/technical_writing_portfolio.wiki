@@ -8,7 +8,7 @@ If you're interested in checking out my copywriting and creative writing project
 
 # Table of contents
 1. [Notion for grocery lists](https://github.com/rinkley1/technical_writing_portfolio/wiki/Notion-for-grocery-lists)
-2. [The Tacommandments | Rulebook for the card game "Holy Taco"](https://github.com/rinkley1/technical_writing_portfolio/wiki/Holy-Taco,-a-card-game-for-taco-addicts#the-tacommandments)
+2. [The Tacommandments | Rulebook for the card game "Holy Taco"](https://github.com/rinkley1/technical_writing_portfolio/wiki/Holy-Taco,-a-card-game-for-taco-addicts)
 3. [Verizon Brand Toolkit](https://github.com/rinkley1/technical_writing_portfolio/wiki/Verizon-Brand-Toolkit)
 4. [Track your Fantasy Baseball Record](https://github.com/rinkley1/technical_writing_portfolio/wiki/Track-your-Fantasy-Baseball-Record)
 
