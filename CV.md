@@ -1,5 +1,1 @@
-<object data="https://github.com/user-attachments/files/18436251/CV_RyanInkley.pdf" type="application/pdf" width="700px" height="700px">
-    <embed src="https://github.com/user-attachments/files/18436251/CV_RyanInkley.pdf">
-        <p>This browser does not support PDFs. Please download the PDF to view it: <a href="https://github.com/user-attachments/files/18436251/CV_RyanInkley.pdf">Download PDF</a>.</p>
-    </embed>
-</object>
+<img width="750" src="https://github.com/user-attachments/assets/f045b532-aa02-4673-8743-1eca2c032172">
