@@ -9,3 +9,5 @@
 ### [Verizon Brand Toolkit](https://github.com/rinkley1/technical_writing_portfolio/wiki/Verizon-Brand-Toolkit)
 
 ### [Fantasy Baseball Record Tracker](https://github.com/rinkley1/technical_writing_portfolio/wiki/Track-your-Fantasy-Baseball-Record)
+
+### [CV](https://github.com/rinkley1/technical_writing_portfolio/wiki/CV)
