@@ -165,12 +165,12 @@ Private Mode. Icebreakers. Reactions. Voting. Our retrospectives have it all. Lo
 > All Miro users get access to real-time alerts
 
 # Toolkit, designed
-<img src="https://github.com/user-attachments/files/18430142/Miro.Tone.of.Voice.2024.pdf" alt="Miro Tone of Voice (2024)" width="750">
-<img src="https://github.com/user-attachments/files/18430146/Miro.Tone.of.Voice.2024.1.pdf" alt="Miro Tone of Voice (2024)" width="750">
-<img src="https://github.com/user-attachments/files/18430147/Miro.Tone.of.Voice.2024.2.pdf" alt="Miro Tone of Voice (2024)" width="750">
-<img src="https://github.com/user-attachments/files/18430155/Miro.Tone.of.Voice.2024.3.pdf" alt="Miro Tone of Voice (2024)" width="750">
-<img src="https://github.com/user-attachments/files/18430158/Miro.Tone.of.Voice.2024.4.pdf" alt="Miro Tone of Voice (2024)" width="750">
-<img src="https://github.com/user-attachments/files/18430161/Miro.Tone.of.Voice.2024.8.pdf" alt="Miro Tone of Voice (2024)" width="750">
-<img src="https://github.com/user-attachments/files/18430163/Miro.Tone.of.Voice.2024.9.pdf" alt="Miro Tone of Voice (2024)" width="750">
-<img src="https://github.com/user-attachments/files/18430165/Miro.Tone.of.Voice.2024.10.pdf" alt="Miro Tone of Voice (2024)" width="750">
-<img src="https://github.com/user-attachments/files/18430167/Miro.Tone.of.Voice.2024.11.pdf" alt="Miro Tone of Voice (2024)" width="750">
+<img src="https://github.com/user-attachments/assets/85475ebd-632f-49ae-b695-bee2ae232c70" alt="Miro Tone of Voice (2024)" width="750">
+<img src="https://github.com/user-attachments/assets/e6df0b27-0509-4961-802a-780264506448" alt="Miro Tone of Voice (2024)" width="750">
+<img src="https://github.com/user-attachments/assets/a83807af-9070-46ba-b569-73e363699596" alt="Miro Tone of Voice (2024)" width="750">
+<img src="https://github.com/user-attachments/assets/9f7254a8-5006-47bd-bdc2-6aa13ce10543" alt="Miro Tone of Voice (2024)" width="750">
+<img src="https://github.com/user-attachments/assets/82477665-37af-439e-840d-5d272a16eb07" alt="Miro Tone of Voice (2024)" width="750">
+<img src="https://github.com/user-attachments/assets/fcd1ee7e-db0a-4434-a01c-b373cbc7ac94" alt="Miro Tone of Voice (2024)" width="750">
+<img src="https://github.com/user-attachments/assets/78b89538-7682-443a-9d1e-5ce8dcfd9f74" alt="Miro Tone of Voice (2024)" width="750">
+<img src="https://github.com/user-attachments/assets/934a8d63-299f-4093-94c2-44a950059b5c" alt="Miro Tone of Voice (2024)" width="750">
+<img src="https://github.com/user-attachments/assets/6d582d0e-84f1-4ffd-9895-39c821ceaedf" alt="Miro Tone of Voice (2024)" width="750">
