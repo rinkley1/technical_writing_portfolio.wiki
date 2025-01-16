@@ -14,8 +14,6 @@ If you're interested in checking out my copywriting and creative writing project
 1. [Fantasy Baseball Record Tracker](https://github.com/rinkley1/technical_writing_portfolio/wiki/Track-your-Fantasy-Baseball-Record)
 1. [CV](https://github.com/rinkley1/technical_writing_portfolio/wiki/CV)
 
-If you dig around you might stumble on some of my other coding projects in Python.
-
 Thanks for stopping by, I hope you have a lovely day.
 
 -Ryan
