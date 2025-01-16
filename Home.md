@@ -12,6 +12,7 @@ If you're interested in checking out my copywriting and creative writing project
 1. [Miro Voice Toolkit](https://github.com/rinkley1/technical_writing_portfolio/wiki/Miro-Voice-Toolkit)
 1. [Verizon Brand Toolkit](https://github.com/rinkley1/technical_writing_portfolio/wiki/Verizon-Brand-Toolkit)
 1. [Fantasy Baseball Record Tracker](https://github.com/rinkley1/technical_writing_portfolio/wiki/Track-your-Fantasy-Baseball-Record)
+1. [CV]
 
 If you dig around you might stumble on some of my other coding projects in Python.
 
