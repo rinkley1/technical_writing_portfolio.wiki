@@ -14,7 +14,7 @@
 * No space between number and "am/pm"  
 * No periods in "am/pm"  
 > Examples:  
-> 3pm, 8:30am
+> 3pm, 8:30am  
 
 ### Months
 * Abbreviate Jan., Feb., Aug., Sept., Oct., Nov., Dec., when writing out a specific date  
@@ -117,3 +117,5 @@
 > Example:  
 > Sign up for Miro
 > All Miro users get access to real-time alerts
+
+Check out the designed version of [our voice guide](https://github.com/rinkley1/technical_writing_portfolio/wiki/Toolkit,-designed).
