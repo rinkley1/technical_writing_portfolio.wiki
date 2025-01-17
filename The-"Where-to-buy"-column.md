@@ -14,4 +14,4 @@ If you go to different grocery stores for different items, create this column.
     
     <img width="750" src="https://github.com/user-attachments/assets/aba2f90e-af83-497e-a5af-59720aa072cf">
 
-Learn about the ["Usual price" column]().
+Learn about the ["Usual price" column](https://github.com/rinkley1/technical_writing_portfolio/wiki/The-%22Usual-price%22-column).
