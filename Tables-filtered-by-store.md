@@ -16,7 +16,7 @@ If you want a way to see only what you need from a certain store, follows these 
     This creates a duplicate copy of your table, and what you do to one effects the other. Sorts and filters do not effect other tables.
 
 1. Give this table the name of one of your grocery stores, like "Target".
-1. Create the same sort that you made [for your main list](https://github.com/rinkley1/technical_writing_portfolio/wiki/Notion-for-grocery-lists/_edit#setting-up-an-auto-sort).
+1. Create the same sort that you made [for your main list](https://github.com/rinkley1/technical_writing_portfolio/wiki/Setting-up-an-auto-sort).
 
 1. Click the filter icon at the top of your database.
 
