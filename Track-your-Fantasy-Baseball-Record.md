@@ -1,5 +1,7 @@
 > This documentation shows how to prep data for a program I wrote in Python for ESPN Fantasy Baseball. The program shows you how your record changed throughout the year. Check out the README [here](https://github.com/rinkley1/fantasy-baseball).
 
+_Read time: 4 minutes_
+
 <details>
   <summary>
 
