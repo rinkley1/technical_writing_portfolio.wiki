@@ -6,4 +6,4 @@
     <img width="750" src="https://github.com/user-attachments/assets/26005e8c-46ce-4193-bc98-95b249f683bc">
 1. Click where it says "Untitled" and give your page a name.
 
-See [the columns]() you'll be making.
+Learn about [the columns](https://github.com/rinkley1/technical_writing_portfolio/wiki/The-columns) you'll be making.
