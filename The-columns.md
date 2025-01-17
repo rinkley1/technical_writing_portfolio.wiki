@@ -16,4 +16,4 @@ The optional columns:
 | [Price difference](https://github.com/rinkley1/technical_writing_portfolio/wiki/Notion-for-grocery-lists#the-price-difference-and--difference-columns) | How much more the item costs at another location |
 | [% difference](https://github.com/rinkley1/technical_writing_portfolio/wiki/Notion-for-grocery-lists#the-price-difference-and--difference-columns) | How much more the item costs at another location, as a percentage |
 
-Let's do [the item column]().
+Start with the ["Item" column]().
