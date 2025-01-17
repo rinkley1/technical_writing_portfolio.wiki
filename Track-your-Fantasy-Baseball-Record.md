@@ -1,5 +1,19 @@
 > This documentation shows how to prep data for a program I wrote in Python for ESPN Fantasy Baseball. The program shows you how your record changed throughout the year. Check out the README [here](https://github.com/rinkley1/fantasy-baseball).
 
+<details>
+  <summary>
+
+### In this article
+
+</summary>
+
+  * [Setup](https://github.com/rinkley1/technical_writing_portfolio/wiki/Track-your-Fantasy-Baseball-Record#setup)  
+  * [Gathering the data](https://github.com/rinkley1/technical_writing_portfolio/wiki/Track-your-Fantasy-Baseball-Record#gather-the-data)  
+  *  [Cleaning up the data](https://github.com/rinkley1/technical_writing_portfolio/wiki/Track-your-Fantasy-Baseball-Record#cleaning-up-the-data)  
+  *  [Setting up an auto sort](https://github.com/rinkley1/technical_writing_portfolio/wiki/Setting-up-an-auto-sort)  
+  
+</details>
+
 # Setup
 You will need an account for [ESPN Fantasy Baseball](https://www.espn.com/fantasy/baseball/) and [Google Sheets](https://docs.google.com/spreadsheets/create). Choose any browser and open two tabs: one for your baseball team, the other with a new sheet.
 
