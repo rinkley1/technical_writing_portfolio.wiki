@@ -15,4 +15,4 @@ Here is an example of what you'll be making:
 Notion can be a bit overwhelming, so this write-up will hopefully make it only whelming. You're going to use the Database feature to create an easy-to-follow, easy-to-update grocery list.
 
 [Let's get started](https://github.com/rinkley1/technical_writing_portfolio/wiki/Getting-started).  
-Learn about the [columns](https://github.com/rinkley1/technical_writing_portfolio/wiki/The-columns) you'll be making.  
+Learn about [the columns you'll be making](https://github.com/rinkley1/technical_writing_portfolio/wiki/The-columns).  
