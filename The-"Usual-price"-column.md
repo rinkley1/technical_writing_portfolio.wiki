@@ -17,4 +17,4 @@ If you want to have quick access to how much you usually pay for an item, follow
 
 If you're diligent and excited about filling out this column, feel free to add all of these. For me, I just add when I'm at the store or feeling particularly hyped about organization.
 
-Learn about the ["Price difference" and "% difference" columns]().
+Learn about the ["Price difference" and "% difference" columns](https://github.com/rinkley1/technical_writing_portfolio/wiki/The-%22Price-difference%22-and-%22%25-difference%22-columns).
