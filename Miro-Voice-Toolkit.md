@@ -1,6 +1,6 @@
 _Read time: 10 minutes_
 
-I worked with in-house creatives and marketing leads to put together and test the Miro Voice toolkit. You'll see the designed version down below.
+I worked with in-house creatives and marketing leads to put together and test the Miro Voice toolkit. You'll also find the designed version.
 
 # Table of contents
 1. [Our tone of voice](https://github.com/rinkley1/technical_writing_portfolio/wiki/_new#our-tone-of-voice)
