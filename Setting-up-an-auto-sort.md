@@ -24,4 +24,4 @@ Sorting lets you choose how rows automatically look when you add or interact wit
 
 Make sure the order of the sorts is checkbox, then "Type", then "Item".
 
-Your page is now ready to go. If you want a bit more customization, start with [the "Where to buy" column]().
+Your page is now ready to go. If you want a bit more customization, start with the ["Where to buy" column]().
