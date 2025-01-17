@@ -1,4 +1,4 @@
-This column is where you'll list your groceries.
+This column is for listing your groceries.
 
 1. Click the column header where it says "Name" and change the name to "Item".
 
