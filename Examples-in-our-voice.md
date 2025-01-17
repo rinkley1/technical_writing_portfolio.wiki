@@ -13,3 +13,5 @@ Choose your colors. Mix and match images. Play with different styles. This is yo
 ##### New:  
 **Retrospectives bursting with new features**  
 Private Mode. Icebreakers. Reactions. Voting. Our retrospectives have it all. Look back on what worked - and what didn't - with inclusive sessions the team will enjoy.  
+
+Take a look at [grammar and style](https://github.com/rinkley1/technical_writing_portfolio/wiki/Grammar-and-other-bits).
