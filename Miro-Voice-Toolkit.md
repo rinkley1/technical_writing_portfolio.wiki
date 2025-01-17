@@ -25,4 +25,4 @@ We want our words to be memorable. When we wrote, "If you have a long word, hunt
 1. Tell stories  
 Let's not focus just on features. Where possible, tell stories. What problems are we solving? Who are we solving them for? Write about the rational and the emotional benefits. Speak to your reader's problem — or their dream.
 
-Let's look at some [examples.](https://github.com/rinkley1/technical_writing_portfolio/wiki/Examples-in-our-voice)
+Let's look at some [examples](https://github.com/rinkley1/technical_writing_portfolio/wiki/Examples-in-our-voice).
