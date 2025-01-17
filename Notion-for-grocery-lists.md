@@ -2,6 +2,20 @@
 
 _Read time: 15 minutes_
 
+<details>
+  <summary>
+
+### In this article
+
+</summary>
+
+  * [Getting started](https://github.com/rinkley1/technical_writing_portfolio/wiki/Getting-started)  
+  * [The columns you'll be making](https://github.com/rinkley1/technical_writing_portfolio/wiki/The-columns)  
+  *  [Arranging your columns](https://github.com/rinkley1/technical_writing_portfolio/wiki/Arranging-your-columns)  
+  *  [Setting up an auto sort](https://github.com/rinkley1/technical_writing_portfolio/wiki/Setting-up-an-auto-sort)  
+  
+</details>
+
 # What you'll be making
 You're going to make a grocery list with three key features:
 1. Reusable list of things you buy
