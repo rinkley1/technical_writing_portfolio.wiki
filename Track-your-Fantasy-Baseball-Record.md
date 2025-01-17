@@ -5,7 +5,7 @@ You will need an account for [ESPN Fantasy Baseball](https://www.espn.com/fantas
 
 # Gather the data
 1.  In your ESPN tab, go to `Scoreboard`.
-1.  Click on the Matchups button and choose `Matchup 1` from the dropdown menu.
+1.  Click on the Matchups button and choose `Matchup 1` from the drop-down menu.
   
 <img src="https://github.com/user-attachments/assets/da379dc5-7478-494a-83d3-f58e8889a055" alt="Choosing matchup" width="750">
   
@@ -29,7 +29,7 @@ You will need an account for [ESPN Fantasy Baseball](https://www.espn.com/fantas
   
 <img src="https://github.com/user-attachments/assets/8bec02ba-c8bb-4510-9b07-75bfa54f193a" alt="Rows" width="750">  
   
-6.  Go to `Edit` and choose `Delete` from the dropdown menu. Finally choose `Selected rows` from the dropdown menu.  
+6.  Go to `Edit` and choose `Delete` from the drop-down menu. Finally choose `Selected rows` from the drop-down menu.  
   
 <img src="https://github.com/user-attachments/assets/39d431c8-4bba-4ac3-86e4-18db58ee5f26" alt="Deleting rows" width="750">  
   
