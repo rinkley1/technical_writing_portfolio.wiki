@@ -1,4 +1,4 @@
-This is where you can pick and choose how much info you want your grocery list to have.
+The columns you choose to make will depend on how much info you want your grocery list to have.
 
 The essential columns:
 | Column | Description |
