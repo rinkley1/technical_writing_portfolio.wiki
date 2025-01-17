@@ -1,4 +1,4 @@
-1. Now you're going to add a new column. Click on the column header with a `+` to open a drop-down menu.
+1. Click on the column header with a `+` to open a drop-down menu.
 
     <img width="750" src="https://github.com/user-attachments/assets/b0c6013e-8f97-4e8e-b5bb-531b89283de1">
 1. Choose `Select`.
