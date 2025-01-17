@@ -5,4 +5,4 @@
     For example, you could add "Bananas", "Whipped cream", and "Ice cream".
 ((GIF))
 
-Time for [the "Type" column]().
+Time for [the "Type" column](https://github.com/rinkley1/technical_writing_portfolio/wiki/The-%22Type%22-column).
