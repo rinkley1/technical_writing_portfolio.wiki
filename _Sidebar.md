@@ -1,6 +1,6 @@
 # Table of contents
 
-### [Notion for grocery lists](https://github.com/rinkley1/technical_writing_portfolio/wiki)
+### [Home](https://github.com/rinkley1/technical_writing_portfolio/wiki)
 
 ### [Notion for grocery lists](https://github.com/rinkley1/technical_writing_portfolio/wiki/Notion-for-grocery-lists)
 
