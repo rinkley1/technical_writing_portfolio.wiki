@@ -28,4 +28,4 @@ Now for the second column.
 
 [Learn how the formula works](https://github.com/rinkley1/technical_writing_portfolio/wiki/Appendix:-Breaking-down-the-formula).
 
-Learn how to create [tables with filters by store]().
+Learn how to create [tables with filters by store](https://github.com/rinkley1/technical_writing_portfolio/wiki/Tables-filtered-by-store).
