@@ -1,4 +1,3 @@
-Here's some before and after examples.
 > ##### Old:
 > **Customize your mind map for a professional look**  
 > Apply colors, images, and different styles to your mind map to tell your story in a professional manner.  
