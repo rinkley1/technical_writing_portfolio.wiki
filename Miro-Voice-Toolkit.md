@@ -2,7 +2,6 @@ I worked with in-house creatives and marketing leads to put together and test th
 
 # Table of contents
 1. [Our tone of voice](https://github.com/rinkley1/technical_writing_portfolio/wiki/_new#our-tone-of-voice)
-1. [5 ways to create a "warm, relaxed confidence" tone](https://github.com/rinkley1/technical_writing_portfolio/wiki/_new#5-ways-to-create-a-warm-relaxed-confidence-tone)
 1. [Examples](https://github.com/rinkley1/technical_writing_portfolio/wiki/Examples-in-our-voice)
 1. [Grammar and other bits](https://github.com/rinkley1/technical_writing_portfolio/wiki/Grammar-and-other-bits)
 1. [Toolkit, designed](https://github.com/rinkley1/technical_writing_portfolio/wiki/Toolkit,-designed)
