@@ -10,4 +10,4 @@ Click and hold on the header row of a column to move the whole column left or ri
 
 <img width="750" src="https://github.com/user-attachments/assets/4452efbd-febe-40d6-ab78-cedad71f5b21">
 
-Learn how to [set up an auto sort]().
+Learn how to [set up an auto sort](https://github.com/rinkley1/technical_writing_portfolio/wiki/Setting-up-an-auto-sort).
