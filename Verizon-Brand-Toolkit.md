@@ -1,3 +1,5 @@
+_Read time: 10 minutes_
+
 I helped craft Verizon's brand toolkit to share out with all of Verizon's agencies and partners.
 
 ![OP_BrandCentral_Home_D_6-column_062519](https://github.com/user-attachments/assets/6dc25794-6f5c-44e9-af0a-b02710ac5af5)
