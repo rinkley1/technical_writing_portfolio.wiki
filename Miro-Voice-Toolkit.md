@@ -1,3 +1,5 @@
+_Read time: 10 minutes_
+
 I worked with in-house creatives and marketing leads to put together and test the Miro Voice toolkit. You'll see the designed version down below.
 
 # Table of contents
