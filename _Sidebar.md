@@ -1,9 +1,10 @@
 # Table of contents
 
-### [Notion for grocery lists](https://github.com/rinkley1/technical_writing_portfolio/wiki/Notion-for-grocery-lists)>
+### [Notion for grocery lists](https://github.com/rinkley1/technical_writing_portfolio/wiki/Notion-for-grocery-lists)
 
 <details>
   <summary>Notion for grocery lists</summary>
+
 </details>
 
 ### [The Tacommandments](https://github.com/rinkley1/technical_writing_portfolio/wiki/Holy-Taco,-a-card-game-for-taco-addicts)
