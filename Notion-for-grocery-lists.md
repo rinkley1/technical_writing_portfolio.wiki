@@ -15,3 +15,5 @@ Here is an example of what you'll be making:
 Notion can be a bit overwhelming, so this write-up will hopefully make it only whelming. You're going to use the Database feature to create an easy-to-follow, easy-to-update grocery list.
 
 [Let's get started]().
+Learn about the [essential columns]().
+Learn about the [optional columns and filters]().
