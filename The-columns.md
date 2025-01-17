@@ -13,7 +13,7 @@ The optional columns:
 | --- | --- |
 | [Where to buy](https://github.com/rinkley1/technical_writing_portfolio/wiki/The-%22Where-to-buy%22-column) | The grocery stores where you buy the item |
 | [Usual price](https://github.com/rinkley1/technical_writing_portfolio/wiki/The-%22Usual-price%22-column) | How much the item usually costs |
-| [Price difference](https://github.com/rinkley1/technical_writing_portfolio/wiki/Notion-for-grocery-lists#the-price-difference-and--difference-columns) | How much more the item costs at another location |
-| [% difference](https://github.com/rinkley1/technical_writing_portfolio/wiki/Notion-for-grocery-lists#the-price-difference-and--difference-columns) | How much more the item costs at another location, as a percentage |
+| [Price difference](https://github.com/rinkley1/technical_writing_portfolio/wiki/The-%22Price-difference%22-and-%22%25-difference%22-columns) | How much more the item costs at another location |
+| [% difference](https://github.com/rinkley1/technical_writing_portfolio/wiki/The-%22Price-difference%22-and-%22%25-difference%22-columns) | How much more the item costs at another location, as a percentage |
 
 Start with the ["Item" column](https://github.com/rinkley1/technical_writing_portfolio/wiki/The-%22Item%22-column).
