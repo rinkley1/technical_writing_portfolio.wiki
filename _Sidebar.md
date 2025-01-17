@@ -6,6 +6,7 @@
   <summary>
 
 ### Notion for grocery lists
+
 </summary>
 
   [What you'll be making](https://github.com/rinkley1/technical_writing_portfolio/wiki/Notion-for-grocery-lists)
