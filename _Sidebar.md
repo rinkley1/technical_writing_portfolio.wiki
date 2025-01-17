@@ -3,7 +3,12 @@
 ### [Notion for grocery lists](https://github.com/rinkley1/technical_writing_portfolio/wiki/Notion-for-grocery-lists)
 
 <details>
-  <summary>Notion for grocery lists</summary>
+  <summary>
+
+### Notion for grocery lists
+</summary>
+
+  [What you'll be making](https://github.com/rinkley1/technical_writing_portfolio/wiki/Notion-for-grocery-lists)
 
 </details>
 
