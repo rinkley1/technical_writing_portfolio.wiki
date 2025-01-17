@@ -20,4 +20,4 @@
 
     <img width="750" src="https://github.com/user-attachments/assets/3ce695d7-dd10-48b2-8559-9f01760b308e">
 
-Learn how to make [the "Checkbox" column](https://github.com/rinkley1/technical_writing_portfolio/wiki/The-%22Checkbox%22-column).
+Learn about the ["Checkbox" column](https://github.com/rinkley1/technical_writing_portfolio/wiki/The-%22Checkbox%22-column).
