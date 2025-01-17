@@ -3,7 +3,7 @@ I worked with in-house creatives and marketing leads to put together and test th
 # Table of contents
 1. [Our tone of voice](https://github.com/rinkley1/technical_writing_portfolio/wiki/_new#our-tone-of-voice)
 1. [5 ways to create a "warm, relaxed confidence" tone](https://github.com/rinkley1/technical_writing_portfolio/wiki/_new#5-ways-to-create-a-warm-relaxed-confidence-tone)
-1. [Examples in our new tone](https://github.com/rinkley1/technical_writing_portfolio/wiki/_new#examples-in-our-new-tone)
+1. [Examples](https://github.com/rinkley1/technical_writing_portfolio/wiki/Examples-in-our-voice)
 1. [Grammar and other bits](https://github.com/rinkley1/technical_writing_portfolio/wiki/_new#grammar-and-other-bits)
 1. [Toolkit, designed]()
 
@@ -25,23 +25,6 @@ Gallop your reader along with verbs. Always prioritize the active tense.
 We want our words to be memorable. When we wrote, "If you have a long word, hunt down a shorter one," the word 'hunt' is descriptive. It paints a picture in your reader's mind.
 1. Tell stories  
 Let's not focus just on features. Where possible, tell stories. What problems are we solving? Who are we solving them for? Write about the rational and the emotional benefits. Speak to your reader's problem — or their dream.
-
-# Examples in our new tone
-> ##### Old:
-> **Customize your mind map for a professional look**  
-> Apply colors, images, and different styles to your mind map to tell your story in a professional manner.  
-
-##### New:  
-**Mind map the way pros do it**  
-Choose your colors. Mix and match images. Play with different styles. This is your story — tell it how you want to.  
- 
-> ##### Old:
-> **Run inclusive introspectives**  
-> Look back on what worked — and what didn't — and come out of your retrospective with valuable input and ideas to improve processes and set your team up for success.  
-
-##### New:  
-**Retrospectives bursting with new features**  
-Private Mode. Icebreakers. Reactions. Voting. Our retrospectives have it all. Look back on what worked - and what didn't - with inclusive sessions the team will enjoy.  
 
 # Grammar and other bits
 ### Date format
