@@ -8,6 +8,7 @@ Adjust the column width by clicking and holding on the line between the header c
 
 Click and hold on the header row of a column to move the whole column left or right. Drag the checkbox column to the left of "Item", and then "Type" in between those two.
 
-<img width="750" src="https://github.com/user-attachments/assets/4452efbd-febe-40d6-ab78-cedad71f5b21">
-
+<img width="750" src="https://github.com/user-attachments/assets/4452efbd-febe-40d6-ab78-cedad71f5b21">  
+<br><br>
+  
 Learn how to [set up an auto sort](https://github.com/rinkley1/technical_writing_portfolio/wiki/Setting-up-an-auto-sort).
