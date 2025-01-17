@@ -26,6 +26,6 @@ Now for the second column.
 
     <img width="750" src="https://github.com/user-attachments/assets/79f4155a-cbcf-467f-9be3-14ff0222a505">
 
-[Read up on how this formula works](https://github.com/rinkley1/technical_writing_portfolio/wiki/Notion-for-grocery-lists/_edit#appendix-breaking-down-the-formula)
+[Read up on how this formula works](https://github.com/rinkley1/technical_writing_portfolio/wiki/Appendix:-Breaking-down-the-formula).
 
 Learn how to create [tables with filters by store]().
