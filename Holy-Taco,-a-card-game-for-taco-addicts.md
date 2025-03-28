@@ -55,9 +55,9 @@ Players flip over the taco card they played. Customers gratefully eat each taco 
 
 Customers join the following of the player who serves them the taco with the most flavor. This is where ***type bonus*** comes in!
 
-> For Example 
+> For Example  
 > Player 1 serves the first customer. Players 2, 3, and 4 serve the second. Nobody serves the third.
-> Player win the first customer. Player 3 has the taco with the most flavor between players 2, 3, and 4. So player 3 wins the second customer.  
+> Player 1 wins the first customer. Player 3 has the taco with the most flavor between players 2, 3, and 4. So player 3 wins the second customer.  
 > And that means... The third customer doesn’t get to eat a taco! Too bad for them.
 
 For more on scoring tacos, see [Taco Scoring](https://github.com/rinkley1/technical_writing_portfolio/wiki/ThTacommandments/_edit#taco-scoring)
@@ -149,8 +149,8 @@ Setup and play is the same except you deal 8 tacos and 2 action cards to every p
 If you’re playing with 6 people, shuffle the last 2 tacos with the 10 action cards and deal 2 of these cards to each player. At least one player will have extra tacos to choose from. A player can only play one action card per round.
 
 # The Tacommandments, Designed
-<img width="880" alt="Rulebook_Front" src="https://github.com/user-attachments/assets/0abcffab-1c96-4e20-a2fa-1ad7d7040456" />
+<img width="880" alt="Rulebook_Front" src="https://github.com/user-attachments/assets/52835a18-61a8-4bdd-8a67-1147ae40a455" />
 <img width="880" alt="Rulebook_Back" src="https://github.com/user-attachments/assets/e573e04f-a390-4ebb-8b1c-3b06765f4bb8" />
 
 # The cards
-<img width="880" alt="Cards" src="https://github.com/user-attachments/assets/fd664bac-b883-49ea-8ef6-3d8fa4456355" />
+<img width="880" alt="Cards" src="https://github.com/user-attachments/assets/8ca5613b-b97c-4eb3-a56f-d47296eaed24" />
