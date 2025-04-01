@@ -20,7 +20,7 @@
 * Abbreviate Jan., Feb., Aug., Sept., Oct., Nov., Dec., when writing out a specific date  
 * Spell out months when not indicating a specific date  
 > Examples:  
-> Aug 7, 2023
+> Aug. 7, 2023  
 > Templates we launched in August
 
 ### Numbers
