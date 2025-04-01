@@ -115,7 +115,7 @@
 ### Third person (Miro/Miro users/Miro community)
 * Formal POV when referring to product names, regulatory topics, legal communication, FAQs, or eligibility rules
 > Example:  
-> Sign up for Miro
+> Sign up for Miro  
 > All Miro users get access to real-time alerts
 
 Check out the designed version of [our voice guide](https://github.com/rinkley1/technical_writing_portfolio/wiki/Toolkit,-designed).
