@@ -113,7 +113,7 @@ Certain effects remove cards from the game. These are not put in discard piles a
 Positive / Negative  
 Certain effects change the CP of a customer to positive or negative. For example, if a customer with a CP of 5 turns negative, their CP becomes -5. When a positive or negative effect occurs, turn the customer card upside down to indicate its CP has changed.
 
-Customer / La Cucaracha 
+Customer / La Cucaracha  
 ***La Cucaracha*** is not a customer. So if a card says it affects a “customer,” then it does not affect ***La Cucaracha***.
 
 Slap Happy  
