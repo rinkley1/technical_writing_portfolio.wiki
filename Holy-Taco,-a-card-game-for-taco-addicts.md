@@ -148,7 +148,7 @@ Setup and play is the same except you deal 8 tacos and 2 action cards to every p
 
 If you’re playing with 6 people, shuffle the last 2 tacos with the 10 action cards and deal 2 of these cards to each player. At least one player will have extra tacos to choose from. A player can only play one action card per round.
 
-# The Tacommandments, Designed
+# The Tacommandments, designed
 <img width="880" alt="Rulebook_Front" src="https://github.com/user-attachments/assets/763046a7-d659-4c15-94f9-ee87ae7ed6ef" />
 <img width="880" alt="Rulebook_Back" src="https://github.com/user-attachments/assets/d35da002-a1d0-409b-a46f-33100ccf3f01" />
 
