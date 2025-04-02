@@ -60,7 +60,7 @@ Customers join the following of the player who serves them the taco with the mos
 > Player 1 wins the first customer. Player 3 has the taco with the most flavor between players 2, 3, and 4. So player 3 wins the second customer.  
 > And that means... The third customer doesn’t get to eat a taco! Too bad for them.
 
-For more on scoring tacos, see [Taco Scoring](https://github.com/rinkley1/technical_writing_portfolio/wiki/ThTacommandments/_edit#taco-scoring)
+For more on scoring tacos, see [Taco Scoring](https://github.com/rinkley1/technical_writing_portfolio/wiki/Holy-Taco,-a-card-game-for-taco-addicts#taco-scoring)
 
 Customer effects  
 * Some customers have a condition that affects how they are won.
