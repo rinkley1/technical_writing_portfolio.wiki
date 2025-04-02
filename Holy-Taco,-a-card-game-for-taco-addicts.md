@@ -30,7 +30,7 @@ The players who play the best tacos win the customer they served. The player wit
 * The cards you collect to win the game. Each has a Customer Point value: ***CP***. Some customers have effects or a condition that affects how they are won. There are 3 types of customers: <img src="https://github.com/user-attachments/assets/4fb871f0-fa40-4488-a2f0-bed7070971fa" alt="Icons" width="75">
 
 #### 2. Tacos
-* The cards you use to win customers. Each has a ***flavor value***. They are discarded after you play them. Most tacos fit a customer type, others don’t.
+* The cards you use to win customers. Each has a ***flavor value***. They are discarded after you play them. Most tacos fit a customer type, some don’t.
 
 #### 3. Action cards
 * Spicy abilities to use during the game.
@@ -75,7 +75,7 @@ Played tacos and unserved customers are moved to separate discard piles.
 The next round  
 Play is the same except the player who went second on the previous round now goes first.
 
-It's time To win  
+It's time to win  
 After 5 rounds, the game is over. Hand out the award. The player with the most CP is the winner. You have reached a higher state of taconsciousness. ¡Felicidades!
 
 ## CP tiebreaker
@@ -116,7 +116,7 @@ Certain effects change the CP of a customer to positive or negative. For example
 Customer / La Cucaracha  
 ***La Cucaracha*** is not a customer. So if a card says it affects a “customer,” then it does not affect ***La Cucaracha***.
 
-Slap happy  
+Slap Happy  
 If someone slaps a customer and it’s not ***La Cucaracha***, that’s very rude. They should probably discard a customer from their following. Or get slapped themselves.
 
 Making the customer line  
@@ -138,7 +138,7 @@ Player 1 serves a <img src="https://github.com/user-attachments/assets/8f72f259-
 Player 2 serves a <img src="https://github.com/user-attachments/assets/16926c24-2941-4bec-9fc8-77757963c0a3" alt="Icon" width="30"> taco to a <img src="https://github.com/user-attachments/assets/49b0d9cf-5c9a-45c2-93d3-c9a6d192777c" alt="Icon" width="21"> customer with 4 flavor.
 **Her** joins player 1’s following because type bonus makes it 5 flavor.
 
-La Cucaracha 
+La Cucaracha  
 After all the slapping, don’t replace it in line with a new card.
 
 ## Full-length game
@@ -149,8 +149,8 @@ Setup and play is the same except you deal 8 tacos and 2 action cards to every p
 If you’re playing with 6 people, shuffle the last 2 tacos with the 10 action cards and deal 2 of these cards to each player. At least one player will have extra tacos to choose from. A player can only play one action card per round.
 
 # The Tacommandments, Designed
-<img width="880" alt="Rulebook_Front" src="https://github.com/user-attachments/assets/52835a18-61a8-4bdd-8a67-1147ae40a455" />
-<img width="880" alt="Rulebook_Back" src="https://github.com/user-attachments/assets/e573e04f-a390-4ebb-8b1c-3b06765f4bb8" />
+<img width="880" alt="Rulebook_Front" src="https://github.com/user-attachments/assets/763046a7-d659-4c15-94f9-ee87ae7ed6ef" />
+<img width="880" alt="Rulebook_Back" src="https://github.com/user-attachments/assets/d35da002-a1d0-409b-a46f-33100ccf3f01" />
 
 # The cards
 <img width="880" alt="Cards" src="https://github.com/user-attachments/assets/8ca5613b-b97c-4eb3-a56f-d47296eaed24" />
