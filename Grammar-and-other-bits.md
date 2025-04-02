@@ -5,7 +5,7 @@
 > Monday, April 29, 2024
 
 ### Days
-* Never use st., th., rd., and th after numbered date  
+* Never use _st_, _th_, or _rd_ after numbered date  
 > Example:  
 > July 1, not July 1st
 
@@ -25,8 +25,8 @@
 
 ### Numbers
 * In regular text:
-  * 1-9, spell them out.
-  * 10+, write as numerals.
+  * 1-9, spell them out
+  * 10+, write as numerals
   * Exception: We can write out 1-9 as numerals in headers or email subject lines
   * If you're using the plus sign, do so only after the number
 > Examples:  
@@ -38,7 +38,7 @@
 ### Percentages
 * Always express as numerals, followed by the "%" symbol
 > Example:  
-> Get over 300% ROI in 3 years, with a 5-month average payback period.
+> Get over 300% ROI in three years, with a five-month average payback period.
 
 ### Button labels and CTAs
 * Sentence case, no terminal punctuation
@@ -70,7 +70,7 @@
 > Welcome to Miro! Your first board awaits.  
 
 ### Colon
-* Only capitalize the first word after a colon if it's a proper noun or the start of a complete sentence.
+* Only capitalize the first word after a colon if it's a proper noun or the start of a complete sentence
 > Examples:  
 > You heard it here first: Ideas become breakthroughs in Miro.  
 > You have two options: sign up or log in.  
@@ -105,12 +105,16 @@
 ### First person (We/Us/Our)
 * Default POV when we are talking about ourselves on web, email, and in-app
 > Example:  
-> We're on a mission     Our community     Join our team    Join us
+> We're on a mission
+> Our community  
+> Join our team  
+> Join us  
 
 ### Second person (You/Your)
 * Default POV when we are talking to users on web, email, and in-app
 > Example:  
-> When you join Miro     When your Miro app
+> When you join Miro  
+> When your Miro app  
 
 ### Third person (Miro/Miro users/Miro community)
 * Formal POV when referring to product names, regulatory topics, legal communication, FAQs, or eligibility rules
