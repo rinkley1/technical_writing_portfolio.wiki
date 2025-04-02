@@ -4,6 +4,6 @@
 <img src="https://github.com/user-attachments/assets/9f7254a8-5006-47bd-bdc2-6aa13ce10543" alt="Miro Tone of Voice (2024)" width="750">
 <img src="https://github.com/user-attachments/assets/82477665-37af-439e-840d-5d272a16eb07" alt="Miro Tone of Voice (2024)" width="750">
 <img src="https://github.com/user-attachments/assets/fcd1ee7e-db0a-4434-a01c-b373cbc7ac94" alt="Miro Tone of Voice (2024)" width="750">
-<img src="https://github.com/user-attachments/assets/78b89538-7682-443a-9d1e-5ce8dcfd9f74" alt="Miro Tone of Voice (2024)" width="750">
-<img src="https://github.com/user-attachments/assets/934a8d63-299f-4093-94c2-44a950059b5c" alt="Miro Tone of Voice (2024)" width="750">
-<img src="https://github.com/user-attachments/assets/6d582d0e-84f1-4ffd-9895-39c821ceaedf" alt="Miro Tone of Voice (2024)" width="750">
+<img src="https://github.com/user-attachments/assets/a3d639e4-37fb-4488-a771-edd9c9f11782" alt="Miro Tone of Voice (2024)" width="750">
+<img src="https://github.com/user-attachments/assets/1d3d4eb7-e58b-49db-b502-c3d4d28edcd8" alt="Miro Tone of Voice (2024)" width="750">
+<img src="https://github.com/user-attachments/assets/c0a6d19d-f9bc-4f1c-81f4-27d918c03b9d" alt="Miro Tone of Voice (2024)" width="750">
